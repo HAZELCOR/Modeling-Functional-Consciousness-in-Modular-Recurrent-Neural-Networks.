@@ -1,0 +1,7 @@
+{
+  "n_main": 1020,
+  "n_amplitudes": 10200,
+  "max_primary_accuracy_error": 3.3306690738754696e-16,
+  "historical_H5_group_test": "secondary alignment analysis; not frozen primary H8 criterion",
+  "H5_10pct_binomial": "frozen H8 primary; do not replace post hoc"
+}

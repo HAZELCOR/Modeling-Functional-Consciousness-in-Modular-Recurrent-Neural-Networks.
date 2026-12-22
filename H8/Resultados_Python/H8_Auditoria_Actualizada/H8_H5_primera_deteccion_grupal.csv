@@ -1,0 +1,7 @@
+d,metric,first_significant_prune
+8,C,0.7
+8,accuracy,0.8
+12,C,0.8
+12,accuracy,0.9
+16,C,0.5
+16,accuracy,0.9

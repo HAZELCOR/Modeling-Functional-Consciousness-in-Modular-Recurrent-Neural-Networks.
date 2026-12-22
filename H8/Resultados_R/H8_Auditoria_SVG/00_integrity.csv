@@ -1,0 +1,6 @@
+"check","value"
+"main_rows","1020"
+"dimensions","8,12,16"
+"training_trials","300"
+"evaluation_trials_per_amplitude","60"
+"pci_nonempty","0"

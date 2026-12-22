@@ -1,0 +1,17 @@
+{
+  "stage": "pilot",
+  "dimensions": [
+    8
+  ],
+  "hypotheses": [
+    "H1"
+  ],
+  "source_sha256": {
+    "cmodel.py": "b6c4a854c039956621bb083cf2edbeaab29a6ad1fe5ab61fcee41dd1a8016da9",
+    "experiments.py": "ca155e76dd45f222011d7d4f957bec2b575f9e53c760d4e81eeb123403b25461"
+  },
+  "python": "3.13.5",
+  "created_utc": "2026-12-10T01:16:57.689920+00:00",
+  "n_rows": 2,
+  "n_amplitudes": 20
+}

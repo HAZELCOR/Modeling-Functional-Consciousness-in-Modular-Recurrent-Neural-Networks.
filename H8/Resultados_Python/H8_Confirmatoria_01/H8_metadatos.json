@@ -1,0 +1,21 @@
+{
+  "stage": "confirm",
+  "dimensions": [
+    8,
+    12,
+    16
+  ],
+  "hypotheses": [
+    "H1",
+    "H4",
+    "H5"
+  ],
+  "source_sha256": {
+    "cmodel.py": "b6c4a854c039956621bb083cf2edbeaab29a6ad1fe5ab61fcee41dd1a8016da9",
+    "experiments.py": "ca155e76dd45f222011d7d4f957bec2b575f9e53c760d4e81eeb123403b25461"
+  },
+  "python": "3.11.7",
+  "created_utc": "2026-12-10T03:48:54.378276+00:00",
+  "n_rows": 1020,
+  "n_amplitudes": 10200
+}
