@@ -1,0 +1,88 @@
+{
+  "source_dir": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/01_Python",
+  "sha256": {
+    "cmodel.py": "46df398e2424b118fab10948752ddda3b6098f1041bba81c9f00a8388a331042",
+    "pci.py": "6a24d99c86df88fadb8b566b110235fde005c958bd7244ac00cc053db94562f3",
+    "experiments.py": "df5d684c01412d00db4939966834a9c987cfccab8d880667ef39ba466b335591"
+  },
+  "checks": {
+    "import_real_cmodel": {
+      "pass": true,
+      "detail": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/01_Python/cmodel.py"
+    },
+    "import_real_pci": {
+      "pass": true,
+      "detail": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/01_Python/pci.py"
+    },
+    "import_real_experiments": {
+      "pass": true,
+      "detail": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/01_Python/experiments.py"
+    },
+    "PCI_acepta_coupling": {
+      "pass": true,
+      "detail": ""
+    },
+    "PCI_acepta_ablate": {
+      "pass": true,
+      "detail": ""
+    },
+    "matriz_efectiva_disponible": {
+      "pass": true,
+      "detail": ""
+    },
+    "W_no_mutada": {
+      "pass": true,
+      "detail": ""
+    },
+    "bloques_intramodulares_intactos": {
+      "pass": true,
+      "detail": ""
+    },
+    "bloques_intermodulares_escalados_una_vez": {
+      "pass": true,
+      "detail": ""
+    },
+    "equivalencia_dinamica_acoplamiento": {
+      "pass": true,
+      "detail": "max_error=0"
+    },
+    "PCI_dos_simulaciones": {
+      "pass": true,
+      "detail": ""
+    },
+    "PCI_coupling_en_ambas": {
+      "pass": true,
+      "detail": ""
+    },
+    "PCI_ablate_en_ambas": {
+      "pass": true,
+      "detail": ""
+    },
+    "evaluate_entrega_coupling_a_PCI": {
+      "pass": true,
+      "detail": ""
+    },
+    "evaluate_usa_W_metric_efectiva": {
+      "pass": true,
+      "detail": ""
+    },
+    "baseline_gi": {
+      "pass": true,
+      "detail": "g_i=1.0; verificar contra protocolo"
+    },
+    "lz_constante": {
+      "pass": true,
+      "detail": "obtenido=2; esperado=2 (solo prueba de regresión)"
+    },
+    "lz_alternante": {
+      "pass": true,
+      "detail": "obtenido=3; esperado=3 (solo prueba de regresión)"
+    },
+    "lz_mixta": {
+      "pass": true,
+      "detail": "obtenido=4; esperado=4 (solo prueba de regresión)"
+    }
+  },
+  "passed": true,
+  "scope": "auditoria tecnica previa; no confirma H9 ni valida el protocolo matematico"
+}

@@ -1,0 +1,122 @@
+{
+  "status": "COMPLETA",
+  "mode": "preflight",
+  "protocol_sha256": null,
+  "purpose": "technical_preflight",
+  "historical_raw_data_available": false,
+  "historical_table_reconstructed": false,
+  "not_an_independent_confirmation": true,
+  "started_utc": "2026-12-10T21:08:54.178217+00:00",
+  "seeds": [
+    100
+  ],
+  "conditions": [
+    {
+      "name": "baseline",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "gi_1.5",
+      "g_e": 1.0,
+      "g_i": 1.5,
+      "coupling": 1.0
+    },
+    {
+      "name": "gi_2",
+      "g_e": 1.0,
+      "g_i": 2.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "gi_3",
+      "g_e": 1.0,
+      "g_i": 3.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "gi_4",
+      "g_e": 1.0,
+      "g_i": 4.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "ge_0.8_gi_2",
+      "g_e": 0.8,
+      "g_i": 2.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "ge_0.6_gi_3",
+      "g_e": 0.6,
+      "g_i": 3.0,
+      "coupling": 1.0
+    },
+    {
+      "name": "coupling_0.7",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.7
+    },
+    {
+      "name": "coupling_0.5",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.5
+    },
+    {
+      "name": "coupling_0.3",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.3
+    }
+  ],
+  "ntrain": 12,
+  "n_per_amplitude": 3,
+  "n_amplitudes": 10,
+  "pci_repeats": 40,
+  "pci_threshold_z": 2.0,
+  "pci_amplitude": 1.0,
+  "reader_training": "retrained_per_condition (experiments.train_reader)",
+  "c3_decoder": "condition_specific Ridge in cmodel.index_components",
+  "model_config": {
+    "d": 8,
+    "alpha": 0.3,
+    "theta": 0.5,
+    "beta": 14.0,
+    "kappa_b": 3.0,
+    "h": 1.5,
+    "noise_sd": 0.02,
+    "g_e": 1.0,
+    "g_i": 1.0,
+    "dopamine": 0.0,
+    "dop_kappa": 1.0,
+    "phi_0": 0.35,
+    "cov_eps": 0.001,
+    "feedback_scale": 0.6,
+    "intermodule_sigma": 0.5,
+    "n_steps": 70,
+    "stimulus_start": 10,
+    "stimulus_end": 15
+  },
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "scipy": "1.12.0",
+  "scikit_learn": "1.4.2",
+  "source_sha256": {
+    "cmodel.py": "46df398e2424b118fab10948752ddda3b6098f1041bba81c9f00a8388a331042",
+    "pci.py": "6a24d99c86df88fadb8b566b110235fde005c958bd7244ac00cc053db94562f3",
+    "experiments.py": "df5d684c01412d00db4939966834a9c987cfccab8d880667ef39ba466b335591"
+  },
+  "runner_sha256": "da08149aa619324ee33abb1bb9b13644671b3c3bb529de79b4e29d20c961bf9d",
+  "completed_seeds": 1,
+  "completed_utc": "2026-12-10T21:08:55.850685+00:00",
+  "n_rows_main": 10,
+  "n_rows_amplitude": 100,
+  "output_sha256": {
+    "experiment_results.csv": "c6c7600d3670b46262a2c8fa5eefb43bd95fddeb36c68f210ffe5cd0b458c477",
+    "amplitude_results.csv": "d79f00a3d55ed3cfac76f9dd2760e29eb5393ab854ea5017a975f4c856605643",
+    "matrix_hashes.csv": "e326b044eec9e72de2a7cc8211fed57758e5682a1c41679a3a322451260662e1"
+  }
+}

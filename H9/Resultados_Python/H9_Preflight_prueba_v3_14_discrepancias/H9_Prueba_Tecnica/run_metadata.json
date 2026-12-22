@@ -1,0 +1,38 @@
+{
+  "profile": "confirm",
+  "stage": "computational evaluation",
+  "protocol_matches_article": false,
+  "seeds": [
+    100,
+    101
+  ],
+  "ntrain": 24,
+  "n_per_amp": 4,
+  "conditions": [
+    "baseline",
+    "gi_1.5",
+    "coupling_0.5"
+  ],
+  "python": "3.11.7",
+  "config": {
+    "d": 8,
+    "alpha": 0.3,
+    "theta": 0.5,
+    "beta": 14.0,
+    "kappa_b": 3.0,
+    "h": 1.5,
+    "noise_sd": 0.02,
+    "g_e": 1.0,
+    "g_i": 1.0,
+    "dopamine": 0.0,
+    "dop_kappa": 1.0,
+    "phi_0": 0.35,
+    "cov_eps": 0.001,
+    "feedback_scale": 0.6,
+    "intermodule_sigma": 0.5,
+    "n_steps": 70,
+    "stimulus_start": 10,
+    "stimulus_end": 15
+  },
+  "generated_at": "2026-12-10T19:59:00.554979+00:00"
+}

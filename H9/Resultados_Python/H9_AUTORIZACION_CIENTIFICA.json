@@ -1,0 +1,13 @@
+{
+  "approved_utc": "2026-12-11T05:19:49.065650+00:00",
+  "approved_by": "confirmación interactiva del responsable",
+  "confirmation": "AUTORIZO CONGELAR H9",
+  "frozen_sha256": "457f27b60e05e3112269f15211b39a2facb44780130b6ff22ddbc925ada4c508",
+  "runner_sha256": "a9d0594bb9d5c1297d5e435eb2c79d1119e2793734e82e3de5193f8f192fb1c6",
+  "historical_inventory_sha256": "f5fffdd8e618d734cde4c79ac00c704ef7499cf50adad1802623a6d0afe2769e",
+  "global_interpretation": "nueve decisiones confirmatorias por intervención, síntesis por familias; no decisión global binaria no especificada",
+  "limitations": [
+    "PCI proxy LZ76 no equivale al PCI clínico TMS-EEG",
+    "la línea base inicial no certifica el pasado de H1-H8"
+  ]
+}

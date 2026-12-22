@@ -1,0 +1,7 @@
+REPRODUCCIÓN COMPUTACIONAL H9; no son datos históricos.
+Unidad estadística: 20 semillas 100-119; diferencias condición menos basal.
+Wilcoxon bilateral exacto mediante enumeración dinámica de signos, rangos promedio y ceros excluidos.
+Holm familia conjunta 18; Holm por métrica 9 solo sensibilidad.
+Regla: dos p ajustados <0.05 y ambas medias pareadas negativas.
+R: R version 4.6.1 (2026-06-24)
+Entrada: /Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H9/Resultados_Python/H9_Reproduccion_h9_confirmatoria_01

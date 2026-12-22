@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-11T05:17:45.031039+00:00",
+  "status": "TECHNICAL_PREPARATION_PASS",
+  "runner_sha256": "a9d0594bb9d5c1297d5e435eb2c79d1119e2793734e82e3de5193f8f192fb1c6",
+  "draft_sha256": "40f5f99b52b298853b0ae503fa3cfe6b5d3c8db8ac434ee91530f659493adce0",
+  "audit_report_sha256": "c54ad364735adf4b8eadaf3da719ff5a01e9a298cf7ac49068a44387828d212e",
+  "aux_sha256": {
+    "H9_analisis_inferencial.R": "170a9278770f1cb14371dc4592eee99807688d8c16e16a4d95aafd6e1b35fcd3",
+    "H9_verificar_corrida.py": "06cb35a3153b347c727cf4c11b931023454e7442ab038861f740651119cb50b2",
+    "H9_integridad_hipotesis_previas.py": "006d49075692b31a6d7c306726036b9179e39037fee9c57194606919925a797c"
+  },
+  "historical_inventory_sha256": "f5fffdd8e618d734cde4c79ac00c704ef7499cf50adad1802623a6d0afe2769e",
+  "r_independent_test": "PASS",
+  "operational_check": "PASS",
+  "historical_limit": "La primera línea base NO prueba integridad histórica anterior",
+  "global_decision": "nine_per_intervention_primary; descriptive_family_synthesis; no posthoc binary global claim"
+}

@@ -1,0 +1,498 @@
+{
+  "status": "PASS",
+  "purpose": "technical_instrumental_audit_not_scientific_confirmation",
+  "seed": 100,
+  "ntrain": 12,
+  "n_per_amplitude": 3,
+  "W_original_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+  "sources_sha256": {
+    "cmodel.py": "46df398e2424b118fab10948752ddda3b6098f1041bba81c9f00a8388a331042",
+    "pci.py": "6a24d99c86df88fadb8b566b110235fde005c958bd7244ac00cc053db94562f3",
+    "experiments.py": "df5d684c01412d00db4939966834a9c987cfccab8d880667ef39ba466b335591"
+  },
+  "generated_utc": "2026-12-10T21:07:53.271398+00:00",
+  "accuracy_definition": "mean of last 3 acc_by_amplitude (amplitudes 7/9,8/9,1)",
+  "ignition_definition": "mean of all 10 ign_by_amplitude",
+  "checks": [
+    {
+      "condition": "baseline",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.7777777777777777,
+      "accuracy_reconstructed": 0.7777777777777777,
+      "ignition": 0.9666666666666666,
+      "ignition_reconstructed": 0.9666666666666666,
+      "C": 0.6549582185535666,
+      "pci": 0.45397868226605653,
+      "status": "PASS"
+    },
+    {
+      "condition": "gi_1.5",
+      "g_e": 1.0,
+      "g_i": 1.5,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.5,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.5,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.5,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 1.5,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.8888888888888888,
+      "accuracy_reconstructed": 0.8888888888888888,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.6837392538954891,
+      "pci": 0.46632847017835966,
+      "status": "PASS"
+    },
+    {
+      "condition": "gi_2",
+      "g_e": 1.0,
+      "g_i": 2.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 2.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.8888888888888888,
+      "accuracy_reconstructed": 0.8888888888888888,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.7024395330019572,
+      "pci": 0.42674234954700047,
+      "status": "PASS"
+    },
+    {
+      "condition": "gi_3",
+      "g_e": 1.0,
+      "g_i": 3.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 3.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.6666666666666666,
+      "accuracy_reconstructed": 0.6666666666666666,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.7299143211815785,
+      "pci": 0.4827515970618205,
+      "status": "PASS"
+    },
+    {
+      "condition": "gi_4",
+      "g_e": 1.0,
+      "g_i": 4.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 4.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 4.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 4.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 1.0,
+          "g_i": 4.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.6666666666666666,
+      "accuracy_reconstructed": 0.6666666666666666,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.7127078473279015,
+      "pci": 0.7406740554197735,
+      "status": "PASS"
+    },
+    {
+      "condition": "ge_0.8_gi_2",
+      "g_e": 0.8,
+      "g_i": 2.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.8,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.8,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.8,
+          "g_i": 2.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.8,
+          "g_i": 2.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 0.8888888888888888,
+      "accuracy_reconstructed": 0.8888888888888888,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.7072990899352087,
+      "pci": 0.49759821082504696,
+      "status": "PASS"
+    },
+    {
+      "condition": "ge_0.6_gi_3",
+      "g_e": 0.6,
+      "g_i": 3.0,
+      "coupling": 1.0,
+      "effective_sha256": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.6,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.6,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.6,
+          "g_i": 3.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 1.0,
+          "effective_hash": "06b599db0dc3d7e6dacafca6d1ab4e699c98c55587d1d61d22b00d31dd2b7f2b",
+          "g_e": 0.6,
+          "g_i": 3.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 1.0,
+      "accuracy_reconstructed": 1.0,
+      "ignition": 1.0,
+      "ignition_reconstructed": 1.0,
+      "C": 0.6962488668056214,
+      "pci": 0.4286114946293654,
+      "status": "PASS"
+    },
+    {
+      "condition": "coupling_0.7",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.7,
+      "effective_sha256": "079dbb9254d37033aa8baa89e4f692b21e677155d9b5e26b722eaa682811cecf",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 0.7,
+          "effective_hash": "079dbb9254d37033aa8baa89e4f692b21e677155d9b5e26b722eaa682811cecf",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 0.7,
+          "effective_hash": "079dbb9254d37033aa8baa89e4f692b21e677155d9b5e26b722eaa682811cecf",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 0.7,
+          "effective_hash": "079dbb9254d37033aa8baa89e4f692b21e677155d9b5e26b722eaa682811cecf",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 0.7,
+          "effective_hash": "079dbb9254d37033aa8baa89e4f692b21e677155d9b5e26b722eaa682811cecf",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 1.0,
+      "accuracy_reconstructed": 1.0,
+      "ignition": 0.0,
+      "ignition_reconstructed": 0.0,
+      "C": 0.5720408391083216,
+      "pci": 0.395492423611595,
+      "status": "PASS"
+    },
+    {
+      "condition": "coupling_0.5",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.5,
+      "effective_sha256": "179cec68aa7f51a5def454d18765ba949a0cdc7b8a747891c52fddc865727a10",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 0.5,
+          "effective_hash": "179cec68aa7f51a5def454d18765ba949a0cdc7b8a747891c52fddc865727a10",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 0.5,
+          "effective_hash": "179cec68aa7f51a5def454d18765ba949a0cdc7b8a747891c52fddc865727a10",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 0.5,
+          "effective_hash": "179cec68aa7f51a5def454d18765ba949a0cdc7b8a747891c52fddc865727a10",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 0.5,
+          "effective_hash": "179cec68aa7f51a5def454d18765ba949a0cdc7b8a747891c52fddc865727a10",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 1.0,
+      "accuracy_reconstructed": 1.0,
+      "ignition": 0.0,
+      "ignition_reconstructed": 0.0,
+      "C": 0.5235495467145754,
+      "pci": 0.3583166976420401,
+      "status": "PASS"
+    },
+    {
+      "condition": "coupling_0.3",
+      "g_e": 1.0,
+      "g_i": 1.0,
+      "coupling": 0.3,
+      "effective_sha256": "2ca134bfdb1eb980a800282b75d001adeef34224e80b1407ac6d60cc563147a0",
+      "routes": [
+        {
+          "route": "entrenamiento",
+          "coupling": 0.3,
+          "effective_hash": "2ca134bfdb1eb980a800282b75d001adeef34224e80b1407ac6d60cc563147a0",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "evaluacion_C",
+          "coupling": 0.3,
+          "effective_hash": "2ca134bfdb1eb980a800282b75d001adeef34224e80b1407ac6d60cc563147a0",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_control",
+          "coupling": 0.3,
+          "effective_hash": "2ca134bfdb1eb980a800282b75d001adeef34224e80b1407ac6d60cc563147a0",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        },
+        {
+          "route": "PCI_perturbacion",
+          "coupling": 0.3,
+          "effective_hash": "2ca134bfdb1eb980a800282b75d001adeef34224e80b1407ac6d60cc563147a0",
+          "g_e": 1.0,
+          "g_i": 1.0,
+          "steps": 70
+        }
+      ],
+      "accuracy": 1.0,
+      "accuracy_reconstructed": 1.0,
+      "ignition": 0.0,
+      "ignition_reconstructed": 0.0,
+      "C": 0.4676761469798361,
+      "pci": 0.3705960476443728,
+      "status": "PASS"
+    }
+  ]
+}

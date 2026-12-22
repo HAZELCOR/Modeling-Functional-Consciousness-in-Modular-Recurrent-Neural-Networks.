@@ -1,0 +1,10 @@
+"condition","C_supported","PCI_supported","joint_supported"
+"gi_1.5",FALSE,FALSE,FALSE
+"gi_2",FALSE,FALSE,FALSE
+"gi_3",FALSE,FALSE,FALSE
+"gi_4",FALSE,FALSE,FALSE
+"ge_0.8_gi_2",FALSE,FALSE,FALSE
+"ge_0.6_gi_3",FALSE,FALSE,FALSE
+"coupling_0.7",TRUE,TRUE,TRUE
+"coupling_0.5",TRUE,TRUE,TRUE
+"coupling_0.3",TRUE,TRUE,TRUE
