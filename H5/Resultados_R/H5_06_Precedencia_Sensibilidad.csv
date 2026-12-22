@@ -1,0 +1,3 @@
+"umbral_retencion_pct","C_primero","accuracy_primero","simultaneo","sin_cruce","semillas_sin_empate","proporcion_C_primero_sin_empate","p_binomial_unilateral"
+90,9,9,2,0,18,0.5,0.592735290527344
+95,8,10,2,0,18,0.444444444444444,0.759658813476562
