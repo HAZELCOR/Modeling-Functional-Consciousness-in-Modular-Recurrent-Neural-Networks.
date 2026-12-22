@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='513.07pt' height='226.77pt' viewBox='0 0 513.07 226.77'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MTMuMDd8MC4wMHwyMjYuNzc='>
+    <rect x='0.00' y='0.00' width='513.07' height='226.77' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTMuMDd8MC4wMHwyMjYuNzc=)'>
+<rect x='0.000000000000064' y='0.000000000000028' width='513.07' height='226.77' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<rect x='47.14' y='11.96' width='449.99' height='169.64' style='stroke-width: 0.87; stroke: none; fill: #FFFFFF;' />
+<rect x='48.59' y='30.43' width='247.49' height='50.39' style='stroke-width: 0.87; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #EAFBFF;' />
+<rect x='48.59' y='114.41' width='247.49' height='50.39' style='stroke-width: 0.87; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #FFF0F8;' />
+<line x1='73.27' y1='181.59' x2='73.27' y2='11.96' style='stroke-width: 0.75; stroke: #D7E1EE; stroke-linecap: butt;' />
+<line x1='218.43' y1='181.59' x2='218.43' y2='11.96' style='stroke-width: 0.75; stroke: #D7E1EE; stroke-linecap: butt;' />
+<line x1='291.01' y1='181.59' x2='291.01' y2='11.96' style='stroke-width: 0.75; stroke: #D7E1EE; stroke-linecap: butt;' />
+<line x1='145.85' y1='181.59' x2='145.85' y2='11.96' style='stroke-width: 1.39; stroke: #101828; stroke-dasharray: 7.40,7.40; stroke-linecap: butt;' />
+<line x1='194.02' y1='55.62' x2='265.03' y2='55.62' style='stroke-width: 10.67; stroke: #00D1FF; stroke-opacity: 0.13;' />
+<line x1='108.82' y1='139.60' x2='226.10' y2='139.60' style='stroke-width: 10.67; stroke: #FF0099; stroke-opacity: 0.13;' />
+<line x1='194.02' y1='55.62' x2='265.03' y2='55.62' style='stroke-width: 4.48; stroke: #00D1FF;' />
+<line x1='108.82' y1='139.60' x2='226.10' y2='139.60' style='stroke-width: 4.48; stroke: #FF0099;' />
+<line x1='194.02' y1='62.76' x2='194.02' y2='48.49' style='stroke-width: 2.24; stroke: #00D1FF; stroke-linecap: butt;' />
+<line x1='108.82' y1='146.74' x2='108.82' y2='132.47' style='stroke-width: 2.24; stroke: #FF0099; stroke-linecap: butt;' />
+<line x1='265.03' y1='62.76' x2='265.03' y2='48.49' style='stroke-width: 2.24; stroke: #00D1FF; stroke-linecap: butt;' />
+<line x1='226.10' y1='146.74' x2='226.10' y2='132.47' style='stroke-width: 2.24; stroke: #FF0099; stroke-linecap: butt;' />
+<circle cx='237.30' cy='55.62' r='7.76' style='stroke-width: 0.58; stroke: #00D1FF; stroke-opacity: 0.18; fill: #00D1FF; fill-opacity: 0.18;' />
+<circle cx='171.78' cy='139.60' r='7.76' style='stroke-width: 0.58; stroke: #FF0099; stroke-opacity: 0.18; fill: #FF0099; fill-opacity: 0.18;' />
+<circle cx='237.30' cy='55.62' r='5.62' style='stroke-width: 0.99; stroke: #101828; fill: #00D1FF;' />
+<polygon points='171.78,146.65 178.82,139.60 171.78,132.56 164.74,139.60 ' style='stroke-width: 0.99; stroke: #101828; fill: #FF0099;' />
+<line x1='302.62' y1='181.59' x2='302.62' y2='11.96' style='stroke-width: 1.17; stroke: #AEBED0; stroke-linecap: butt;' />
+<text x='317.14' y='25.14' style='font-size: 9.39px; font-weight: bold;fill: #1F6FFF; font-family: "Times New Roman";' textLength='14.06px' lengthAdjust='spacingAndGlyphs'>rho</text>
+<text x='357.78' y='25.14' style='font-size: 9.39px; font-weight: bold;fill: #1F6FFF; font-family: "Times New Roman";' textLength='31.50px' lengthAdjust='spacingAndGlyphs'>95% CI</text>
+<text x='439.07' y='25.14' style='font-size: 9.39px; font-weight: bold;fill: #1F6FFF; font-family: "Times New Roman";' textLength='29.97px' lengthAdjust='spacingAndGlyphs'>Holm p</text>
+<text x='317.14' y='58.83' style='font-size: 9.67px; font-weight: bold;fill: #101828; font-family: "Times New Roman";' textLength='21.80px' lengthAdjust='spacingAndGlyphs'>0.630</text>
+<text x='317.14' y='142.81' style='font-size: 9.67px; font-weight: bold;fill: #101828; font-family: "Times New Roman";' textLength='21.80px' lengthAdjust='spacingAndGlyphs'>0.179</text>
+<text x='357.78' y='58.45' style='font-size: 8.54px;fill: #101828; font-family: "Times New Roman";' textLength='48.38px' lengthAdjust='spacingAndGlyphs'>[0.332, 0.821]</text>
+<text x='357.78' y='142.43' style='font-size: 8.54px;fill: #101828; font-family: "Times New Roman";' textLength='51.22px' lengthAdjust='spacingAndGlyphs'>[-0.255, 0.553]</text>
+<text x='439.07' y='58.83' style='font-size: 9.67px; font-weight: bold;fill: #101828; font-family: "Times New Roman";' textLength='26.64px' lengthAdjust='spacingAndGlyphs'>0.0006</text>
+<text x='439.07' y='142.81' style='font-size: 9.67px; font-weight: bold;fill: #101828; font-family: "Times New Roman";' textLength='26.64px' lengthAdjust='spacingAndGlyphs'>0.3638</text>
+<text x='14.57' y='58.94' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='6.67px' lengthAdjust='spacingAndGlyphs'>C</text>
+<text x='21.23' y='58.94' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='2.50px' lengthAdjust='spacingAndGlyphs'> </text>
+<text x='23.73' y='58.94' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='11.39px' lengthAdjust='spacingAndGlyphs'>vs.</text>
+<text x='35.12' y='58.94' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='2.50px' lengthAdjust='spacingAndGlyphs'> </text>
+<text x='37.62' y='58.94' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='5.48px' lengthAdjust='spacingAndGlyphs'>κ</text>
+<polyline points='37.62,52.77 43.11,52.77 ' style='stroke-width: 0.75; stroke: #101828;' />
+<text x='13.95' y='142.92' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='6.67px' lengthAdjust='spacingAndGlyphs'>C</text>
+<text x='20.61' y='142.92' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='2.50px' lengthAdjust='spacingAndGlyphs'> </text>
+<text x='23.11' y='142.92' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='11.39px' lengthAdjust='spacingAndGlyphs'>vs.</text>
+<text x='34.50' y='142.92' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='2.50px' lengthAdjust='spacingAndGlyphs'> </text>
+<text x='37.00' y='142.92' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='6.11px' lengthAdjust='spacingAndGlyphs'>L</text>
+<text x='73.27' y='191.59' text-anchor='middle' style='font-size: 9.00px;fill: #101828; font-family: "Times New Roman";' textLength='14.25px' lengthAdjust='spacingAndGlyphs'>-0.5</text>
+<text x='145.85' y='191.59' text-anchor='middle' style='font-size: 9.00px;fill: #101828; font-family: "Times New Roman";' textLength='4.50px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='218.43' y='191.59' text-anchor='middle' style='font-size: 9.00px;fill: #101828; font-family: "Times New Roman";' textLength='11.25px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='291.01' y='191.59' text-anchor='middle' style='font-size: 9.00px;fill: #101828; font-family: "Times New Roman";' textLength='11.25px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='201.35' y='210.44' style='font-size: 10.00px;fill: #101828; font-family: "Times New Roman";' textLength='133.36px' lengthAdjust='spacingAndGlyphs'>Spearman correlation coefficient </text>
+<text x='334.71' y='210.44' style='font-size: 10.00px;fill: #101828; font-family: "Symbol";' textLength='5.48px' lengthAdjust='spacingAndGlyphs'>ρ</text>
+<text x='340.20' y='212.01' style='font-size: 7.00px;fill: #101828; font-family: "Times New Roman";' textLength='2.72px' lengthAdjust='spacingAndGlyphs'>s</text>
+</g>
+</g>
+</svg>

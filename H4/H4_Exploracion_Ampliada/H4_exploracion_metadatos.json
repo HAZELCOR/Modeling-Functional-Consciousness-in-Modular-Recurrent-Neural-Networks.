@@ -1,0 +1,63 @@
+{
+  "stage": "exploratory_extended_after_initial_confirmatory",
+  "note": "Ganancias exploratorias superiores a 2.0; resultados no confirmatorios. No modificar la regla ni la hipótesis original retrospectivamente.",
+  "gains": [
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "ntrain": 300,
+  "n_per_amp": 60,
+  "n_amplitudes": 10,
+  "model_config": {
+    "d": 8,
+    "alpha": 0.3,
+    "theta": 0.5,
+    "beta": 14.0,
+    "kappa_b": 3.0,
+    "h": 1.5,
+    "noise_sd": 0.02,
+    "g_e": 1.0,
+    "g_i": 1.0,
+    "dopamine": 0.0,
+    "dop_kappa": 1.0,
+    "phi_0": 0.35,
+    "cov_eps": 0.001,
+    "feedback_scale": 0.6,
+    "intermodule_sigma": 0.5,
+    "n_steps": 70,
+    "stimulus_start": 10,
+    "stimulus_end": 15
+  },
+  "elapsed_seconds": 19.366766691207886,
+  "source_hashes": {
+    "cmodel.py": "b6c4a854c039956621bb083cf2edbeaab29a6ad1fe5ab61fcee41dd1a8016da9",
+    "experiments.py": "ca155e76dd45f222011d7d4f957bec2b575f9e53c760d4e81eeb123403b25461"
+  },
+  "python": "3.13.5"
+}

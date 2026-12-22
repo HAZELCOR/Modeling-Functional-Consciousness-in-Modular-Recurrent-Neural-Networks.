@@ -1,0 +1,17 @@
+"variable","g_E","frecuencia_bootstrap"
+"C",0.5,0
+"C",0.75,0
+"C",1,1e-04
+"C",1.25,0.0985
+"C",1.5,0.9014
+"C",3,0
+"C",3.5,0
+"C",4,0
+"accuracy",0.5,0
+"accuracy",0.75,0
+"accuracy",1,0.9399
+"accuracy",1.25,0.0601
+"accuracy",1.5,0
+"accuracy",3,0
+"accuracy",3.5,0
+"accuracy",4,0

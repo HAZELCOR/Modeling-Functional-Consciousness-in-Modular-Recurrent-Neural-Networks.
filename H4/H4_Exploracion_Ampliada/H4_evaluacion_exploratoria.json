@@ -1,0 +1,97 @@
+{
+  "exploratory_gains": [
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "new_rows": 120,
+  "comparison_rows": 260,
+  "diagnostic_rows": 120,
+  "n_seeds": 20,
+  "primary_C_peak_gain": 1.5,
+  "C_peak": 0.593614909,
+  "C_g4": 0.539743458,
+  "C_decrease_peak_to_4": 0.053871451000000015,
+  "C_relative_decrease_peak_to_4": 0.09075151277913744,
+  "accuracy_at_4": 0.248611111,
+  "paired": [
+    {
+      "comparison": "C(1.50)-C(2.00)",
+      "mean_difference": 0.008067825679494628,
+      "sd_difference": 0.018514329292247386,
+      "ci95_boot_low": 0.0007810895692382976,
+      "ci95_boot_high": 0.016469676686290638,
+      "positive_count": 12,
+      "n": 20,
+      "p_exploratory_unadjusted": 0.08842658996582031
+    },
+    {
+      "comparison": "C(1.50)-C(2.25)",
+      "mean_difference": 0.01394213475762059,
+      "sd_difference": 0.02045542515514641,
+      "ci95_boot_low": 0.005997086449806843,
+      "ci95_boot_high": 0.023357110798963424,
+      "positive_count": 15,
+      "n": 20,
+      "p_exploratory_unadjusted": 0.0013561248779296875
+    },
+    {
+      "comparison": "C(1.50)-C(2.50)",
+      "mean_difference": 0.019166511729988116,
+      "sd_difference": 0.021027048678564097,
+      "ci95_boot_low": 0.011131506076233333,
+      "ci95_boot_high": 0.028968129799357277,
+      "positive_count": 20,
+      "n": 20,
+      "p_exploratory_unadjusted": 9.5367431640625e-07
+    },
+    {
+      "comparison": "C(1.50)-C(2.75)",
+      "mean_difference": 0.025812024573355075,
+      "sd_difference": 0.021032909243016932,
+      "ci95_boot_low": 0.017805554112845817,
+      "ci95_boot_high": 0.03547249198708674,
+      "positive_count": 20,
+      "n": 20,
+      "p_exploratory_unadjusted": 9.5367431640625e-07
+    },
+    {
+      "comparison": "C(1.50)-C(3.00)",
+      "mean_difference": 0.03253050099121546,
+      "sd_difference": 0.021406199503702133,
+      "ci95_boot_low": 0.024213203427341953,
+      "ci95_boot_high": 0.042366260041946116,
+      "positive_count": 20,
+      "n": 20,
+      "p_exploratory_unadjusted": 9.5367431640625e-07
+    },
+    {
+      "comparison": "C(1.50)-C(3.50)",
+      "mean_difference": 0.043751865408200745,
+      "sd_difference": 0.02209857049757425,
+      "ci95_boot_low": 0.0350794856477639,
+      "ci95_boot_high": 0.054012113094091645,
+      "positive_count": 20,
+      "n": 20,
+      "p_exploratory_unadjusted": 9.5367431640625e-07
+    },
+    {
+      "comparison": "C(1.50)-C(4.00)",
+      "mean_difference": 0.0538714505931492,
+      "sd_difference": 0.023772116662520576,
+      "ci95_boot_low": 0.04454394708022441,
+      "ci95_boot_high": 0.06451526883460502,
+      "positive_count": 20,
+      "n": 20,
+      "p_exploratory_unadjusted": 9.5367431640625e-07
+    }
+  ],
+  "notes": [
+    "Ganancias elegidas para exploración después del análisis inicial; las pruebas son exploratorias y no prueban confirmación independiente.",
+    "La fracción |estado|>umbral es una aproximación diagnóstica a saturación de activación, no prueba de inestabilidad numérica.",
+    "Las mismas semillas 100-119 reutilizadas constituyen continuidad descriptiva; para confirmación se necesitan nuevas semillas."
+  ]
+}

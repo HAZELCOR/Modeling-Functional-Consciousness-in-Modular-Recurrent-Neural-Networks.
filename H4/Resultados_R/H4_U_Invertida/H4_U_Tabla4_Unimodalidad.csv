@@ -1,0 +1,3 @@
+"variable","maximo_observado_gE","maximo_interior_observado","secuencia_estrictamente_unimodal","fraccion_boot_maximo_interior","fraccion_boot_unimodal"
+"C",1.5,TRUE,TRUE,1,1
+"accuracy",1,TRUE,FALSE,1,0.2417

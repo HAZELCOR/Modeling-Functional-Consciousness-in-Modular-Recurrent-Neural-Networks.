@@ -1,0 +1,73 @@
+{
+  "hipotesis_literal": "H4. Existe un rango de ganancia excitatoria gE en el que el índice y la exactitud son máximos; fuera de él se degradan (U invertida).",
+  "alcance": "ÚNICAMENTE CSV BRUTOS Y VERIFICACIÓN DE INTEGRIDAD. Sin inferencia estadística ni conclusión para H4.",
+  "origen_codigo": "cmodel.py y experiments.py provienen del ZIP subido en este turno, usados sin edición",
+  "n_semillas": 20,
+  "semillas": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "ganancias_ge": [
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "n_combinaciones": 140,
+  "n_amplitudes_por_combinacion": 10,
+  "ensayos_entrenamiento": 300,
+  "ensayos_prueba_por_amplitud": 60,
+  "dimension_modulo": 8,
+  "g_i_constante": 1.0,
+  "reentrenamiento_clasificador_por_condicion": true,
+  "archivos": {
+    "experiment_results.csv": {
+      "bytes": 31781,
+      "sha256": "9ceddab86c52f128922a2a16000a1e6185dc9b2df4af7d1766b27b7d8f0d5783"
+    },
+    "amplitude_results.csv": {
+      "bytes": 71980,
+      "sha256": "7d1e5ec3bc356b95b1f96b4e67d3990f72feb0a0bb2a57c4f8d885459be5fe61"
+    }
+  },
+  "codigo_sha256": {
+    "cmodel.py": "b6c4a854c039956621bb083cf2edbeaab29a6ad1fe5ab61fcee41dd1a8016da9",
+    "experiments.py": "ca155e76dd45f222011d7d4f957bec2b575f9e53c760d4e81eeb123403b25461"
+  },
+  "verificaciones": {
+    "filas_experiment_results": 140,
+    "filas_amplitude_results": 1400,
+    "duplicados": 0,
+    "max_error_aritmetico_C": 1.1102230246251565e-16,
+    "max_error_exactitud": 1.1102230246251565e-16,
+    "max_error_ignicion": 2.220446049250313e-16,
+    "media_C_ge_1.0": 0.5635650327533409,
+    "media_exactitud_ge_1.0": 0.8080555555555555
+  },
+  "notas": [
+    "PCI no calculado: pci=NaN de forma esperada.",
+    "En run_metadata.json la clave protocol_matches_article es un nombre heredado del programa; no se han usado valores experimentales del artículo antiguo.",
+    "La rejilla procede del protocolo H4 ya descrito anteriormente, no de los resultados del artículo antiguo."
+  ]
+}
