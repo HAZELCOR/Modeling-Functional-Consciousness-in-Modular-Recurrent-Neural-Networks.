@@ -1,0 +1,7 @@
+"tabla","prueba","severidad","detalle","n_afectados"
+"C01_vs_M16_A","COBERTURA_CLAVES","ERROR","Solo izquierda: 2004 ; solo derecha: 2004 ; duplicados: 0 / 0",4008
+"M16_B_vs_C21","COBERTURA_CLAVES","ERROR","Solo izquierda: 7 ; solo derecha: 7 ; duplicados: 0 / 0",14
+"M16_B_vs_C20","COBERTURA_CLAVES","ERROR","Solo izquierda: 7 ; solo derecha: 7 ; duplicados: 0 / 1176",1190
+"M16_B_vs_C14","COBERTURA_CLAVES","ERROR","Solo izquierda: 7 ; solo derecha: 7 ; duplicados: 0 / 47971",47985
+"H4_C34_vs_R01","COBERTURA_CLAVES","ERROR","Solo izquierda: 84 ; solo derecha: 84 ; duplicados: 3724 / 0",3892
+"M16_B_vs_R02","COBERTURA_CLAVES","ERROR","Solo izquierda: 21 ; solo derecha: 21 ; duplicados: 0 / 0",42

@@ -1,0 +1,8 @@
+integration,phi0,weight_id,lambda1,lambda2,lambda3,lambda4,lambda5,H1_criterio_tres_contrastes,H2_criterio_cuatro_contrastes,H3_rho_C_kappa_descriptivo,H3_rho_C_L_descriptivo,H3_ambas_direcciones_positivas_NO_confirmacion,H4_cuatro_contrastes,H4_C_central_mayor_baja,H4_C_central_mayor_alta,H5_orden_grupal_Holm_NO_orden_individual,H5_primera_poda_C,H5_primera_poda_exactitud,H1_H2_H4_H5_simultaneos_EXPLORATORIO
+normalized,0.1,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6267104542966612,0.1868661107465041,True,True,True,True,True,0.7,0.8,True
+normalized,0.2,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6327312534209085,0.1821944579778415,True,True,True,True,True,0.7,0.8,True
+normalized,0.35,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6299945265462507,0.1786220176253348,True,True,True,True,True,0.7,0.8,True
+normalized,0.5,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6299945265462507,0.1786220176253348,True,True,True,True,True,0.7,0.8,True
+normalized,0.75,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6201423097974823,0.1679046965678148,True,True,True,True,True,0.7,0.8,True
+normalized,1.0,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6201423097974823,0.1679046965678148,True,True,True,True,True,0.7,0.8,True
+ratio,,equal,0.2,0.2,0.2,0.2,0.2,True,True,0.6130268199233717,0.1632330437991521,True,False,True,False,True,0.7,0.8,False

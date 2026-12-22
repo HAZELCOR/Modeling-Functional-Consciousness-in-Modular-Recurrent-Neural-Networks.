@@ -1,0 +1,13 @@
+ecuacion,variante,clase,computable_ahora,insumos,limitacion
+17,arithmetic,AGREGACION,SI,Cinco componentes; pesos iguales,Indice original; control positivo
+17,geometric,AGREGACION,SI,Cinco componentes; pesos iguales,Cero componente implica indice cero
+18,quadratic,AGREGACION,SI,Cinco componentes; p=2,Media potencial; no cambia integracion
+18,harmonic,AGREGACION,SI,Cinco componentes; p=-1,Manejo exacto de componentes cero
+18,minimum,AGREGACION,SI,Cinco componentes; limite p->-infinito,El minimo es independiente de pesos positivos
+19,penalized,AGREGACION,SI,Cinco componentes; std poblacional ddof=0,Formula original no ponderada
+20,hierarchical,AGREGACION,SI,"Cinco componentes; nucleo c1-c2, soporte c3-c5",Formula original no ponderada
+14,ratio,INTEGRACION,SI,Columna c1_ratio,Ya analizada con agregacion aritmetica; ahora cruces exploratorios
+9,normalized_phi0,INTEGRACION,SI,Columna phi y escala phi0,Seis escalas preexistentes
+15,causal_temporal_VAR1,INTEGRACION,NO,Estados por ensayo y tiempo; regresiones y covarianzas residuales,No reconstruible desde CSV agregados
+III-D,linear_phi_proxy,INTEGRACION,NO,Estados multivariados y particiones,Requiere datos dinamicos o simulaciones
+III-E,pca_standardized,AGREGACION,CONDICIONAL,"Regla fija de ajuste PCA, orientacion y reescalado",No mezclar escalas ajustadas por condicion; evitar fuga de informacion

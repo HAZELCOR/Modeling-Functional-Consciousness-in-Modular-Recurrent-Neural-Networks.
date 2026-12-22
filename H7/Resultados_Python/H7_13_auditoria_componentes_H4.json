@@ -1,0 +1,46 @@
+{
+  "estado": "H7_13_EXPLORATORIO_NO_REEMPLAZA_H1_H6",
+  "n_configuraciones": 49,
+  "n_semillas": 20,
+  "n_inversiones": 7,
+  "n_componentes": 980,
+  "n_shapley": 160,
+  "n_resumen": 8,
+  "n_sensibilidad": 7,
+  "max_error_C14": 1.176836406102666e-14,
+  "max_error_media_H7_12": 1.1102230246251565e-16,
+  "max_error_cierre_shapley": 2.0122792321330962e-16,
+  "H4_mantenida_H7_12": 32,
+  "signflip": "2^20 combinaciones de signos, bilateral, estadistico suma/media; requiere simetria/intercambiabilidad de signos bajo H0",
+  "shapley": "Descomposicion algebraica simetrica de 9 pares cruzados de ganancias por semilla; no causal",
+  "jensen": "Media de f(componentes) menos f(media de componentes) por region; diagnostico de no linealidad",
+  "multiplicidad": "Holm 7 inversiones exploratorio y post-seleccion; NO correccion global de 49 configuraciones",
+  "fuentes_sha256": {
+    "H4_original.csv": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+    "H7_C14_agregaciones_matematicas_48020.csv": "c7f7b37edcc8689bd015d203c158f89c8c9f84a2b289f8f13610cf4476293283",
+    "H7_C24_H4_efectos_pareados_49.csv": "ad93b3e6b1cc7c68ba750f5341a2f965046684ca61d536b6480e4b3b0ee93bf8",
+    "H7_C25_H4_detalle_20_semillas_49.csv": "1d117cf7ec8a8cbead7db58a702b96383e74bbf8f797c871276d50bd3d733e04",
+    "H7_C26_H4_clasificacion_49.csv": "42cd472d5d495a6c827efdfa662c8f5f3505834197793ad813a533d64a545056"
+  },
+  "codigo_sha256": "1c5630c4b030918d52c6463df26f7952c310d302f2de0cf09469e3689427505e",
+  "entorno": {
+    "python": "3.11.7 (v3.11.7:fa7a6f2303, Dec  4 2023, 15:22:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "plataforma": "macOS-13.7.8-x86_64-i386-64bit"
+  },
+  "salidas_sha256": {
+    "H7_C28_H4_componentes_regionales_49.csv": "353f7cb3abc56bd7740ea1a93b44ef06d31f49d9008e4279e644b6360942d97b",
+    "H7_C29_H4_shapley_inversiones_160.csv": "a3ffedfd3f77891f97ba8b6e7938276d5ad03478166cbbbc0befa9a88a85595c",
+    "H7_C30_H4_mecanismos_inversiones.csv": "50724f74c637f06e3a6588b1aed515eb5b62d61f6094ff5e107f248a8849d3b6",
+    "H7_C31_H4_signflip_sensibilidad.csv": "8b7854e797e724aa93141c7ee4c3cf5f9001b0a68e2e3ae1fd40046b696d5d46"
+  },
+  "advertencias": [
+    "No se modifican fuentes ni H1-H6/H7 previos.",
+    "La prueba signflip de medias no contrasta el mismo estimando que Wilcoxon.",
+    "El ajuste Holm de siete inversiones es post-seleccion y no otorga control confirmatorio global.",
+    "La descomposicion Shapley es algebraica, dependiente de las funciones elegidas, no causal.",
+    "No se generan imagenes ni SVG."
+  ]
+}

@@ -1,0 +1,6 @@
+criterio,n_configuraciones,n_conservan,porcentaje_en_malla,alcance
+H1_criterio_tres_contrastes,3507,3507,100.0,contrastes exploratorios
+H2_criterio_cuatro_contrastes,3507,3507,100.0,contrastes exploratorios
+H4_cuatro_contrastes,3507,1673,47.70459081836327,contrastes exploratorios
+H5_orden_grupal_Holm_NO_orden_individual,3507,2336,66.6096378671229,precedencia grupal exploratoria
+H3_ambas_direcciones_positivas_NO_confirmacion,3507,3299,94.06900484744796,"solo signo de correlaciones, no inferencia"

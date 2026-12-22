@@ -1,0 +1,23 @@
+H7_15 - VALIDACION INDEPENDIENTE R; ANALISIS EXPLORATORIO
+Fecha: 2026-12-08 17:45:18 -05
+R: R version 4.6.1 (2026-06-24)
+Fuente: /Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H7/Resultados_Python/H7_C34_H4_3920_pares_auditoria.csv
+Los p se calculan SOLO desde C34; C32 y C33 se usan despues para comparar.
+Enumeracion exacta: 1024 x 1024 patrones por contraste; tolerancia 1e-12.
+Contrastes: 196 Pares: 3920 Configuraciones: 49
+Max abs delta p: 0
+Max abs delta Holm4: 0
+Max abs delta Holm196: 0
+Estados Holm4 discordantes: 0
+Estados Holm196 discordantes: 0
+Decisiones H4 Holm4 R: 33
+Decisiones H4 Holm196 R: 30
+Decisiones H4 Holm4 discordantes: 49
+Decisiones H4 Holm196 discordantes: 49
+Contrastes con rangos absolutos empatados: 49
+Contrastes cuyo conteo exacto depende de tolerancia: 24
+ADVERTENCIAS: signflip requiere intercambiabilidad/simetria de signos bajo H0.
+La prueba Wilcoxon aproximada de R no reproduce necesariamente SciPy exact.
+Holm global controla FWER solo si los p individuales son validos.
+Sin margen sustantivo previo, no se puede concluir equivalencia de magnitudes.
+No se modifica H1-H6 ni H7_09-H7_14.

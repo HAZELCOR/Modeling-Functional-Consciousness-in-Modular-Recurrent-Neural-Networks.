@@ -1,0 +1,47 @@
+{
+  "status": "CONSOLIDACION_EXPLORATORIA_NO_DICTAMEN_H7",
+  "source_sha256": {
+    "H1": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+    "H2": "0425506dcbace9f0be6aec427bf3f7bc614f2772af2bcdc9f8fd8b1e86c66f96",
+    "H3": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+    "H3_levels": "12f22898eb82ffa133dff67d13923b43f8ae066d0ff180103a69a2b0ed0d023c",
+    "H5": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e"
+  },
+  "H4_source_sha256": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+  "H4_sensitivity_sha256": "d0b70bf9034f025094aaa2b27260ea4d88aeed8298349c71ae092e0b55ed451a",
+  "prior_zip_sha256": "800d545d53f168f47cbf84f0ad11cdd33a8078ff3cfbaf9e529d2af4b5cbca42",
+  "sample_sizes": {
+    "H1": 40,
+    "H2": 60,
+    "H3": 580,
+    "H3_distinct_conditions": 28,
+    "H4": 160,
+    "H5": 140
+  },
+  "matched_configs": 3507,
+  "baseline": {
+    "H3_rho_kappa": 0.6299945265462507,
+    "H3_rho_L": 0.1786220176253348,
+    "H5_first_C": 0.7,
+    "H5_first_accuracy": 0.8,
+    "H4_four_contrasts": true
+  },
+  "counts": {
+    "H1_criterio_tres_contrastes": 3507,
+    "H2_criterio_cuatro_contrastes": 3507,
+    "H4_cuatro_contrastes": 1673,
+    "H5_orden_grupal_Holm_NO_orden_individual": 2336,
+    "H3_ambas_direcciones_positivas_NO_confirmacion": 3299,
+    "H1_H2_H4_H5_simultaneos_EXPLORATORIO": 1057
+  },
+  "limitations": [
+    "H3: correlaciones descriptivas; no se repitieron 10000 permutaciones, Holm y bootstrap para 3507 variantes.",
+    "H5: orden de primera significación grupal; no reproduce el análisis de precedencia individual, que no apoyó H5 de forma uniforme.",
+    "Variante ratio requiere validación adicional frente a ecuación 14 en fuentes originales.",
+    "Falta variante causal de integración (ecuación 15), que necesita estados temporales.",
+    "Faltan agregaciones alternativas (ecuaciones 18-20).",
+    "Los 3507 puntos de la malla no son réplicas independientes ni una probabilidad de robustez.",
+    "No se hizo validación inferencial independiente en RStudio.",
+    "No se cambia ninguna conclusión ni dato de H1-H6."
+  ]
+}

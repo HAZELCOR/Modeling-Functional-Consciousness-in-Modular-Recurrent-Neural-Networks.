@@ -1,0 +1,46 @@
+{
+  "estado": "H7_INTERSECCION_EXPLORATORIA_NO_CONFIRMACION",
+  "hipotesis": "Robustez H1-H5 ante lambda, phi0 y variante de integracion",
+  "n_configuraciones": 3507,
+  "criterios_originalmente_respaldados": [
+    "H1_tres_contrastes_exploratorios",
+    "H2_cuatro_contrastes_exploratorios",
+    "H3_kappa_positiva_significativa",
+    "H4_cuatro_contrastes_exploratorios",
+    "H5_precedencia_grupal_Holm_exploratoria"
+  ],
+  "exclusion_del_criterio_conjunto": "H3 C-L no fue significativa en el análisis original; no se exige que sea significativa para mantener las conclusiones originales.",
+  "resultados": {
+    "n": 3507,
+    "H1": 3507,
+    "H2": 3507,
+    "H3_kappa": 3378,
+    "H4": 1673,
+    "H5": 2336,
+    "cinco_criterios": 1050,
+    "H3_L_no_confirmatorio": 257
+  },
+  "fuentes_sha256": {
+    "matriz": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01",
+    "h3": "6ef66b1bce6dd966e5d0b18ff22635d7aa1afc7ca877b3e7b916fe2bf4268145",
+    "h5": "6da895ed6c4673eac94855dc8859f231314736f1526742302ba1d1986c2afc17",
+    "m0": "9e262c1b732fd89b2ca4fe81b44f5242a5a0cbce80fcddd688907a73f53bb2ab",
+    "m3": "cf7d8474def6d3c01b36aed7e5e2df7caac3275f0ad1f9c71f7879f1b54424e0",
+    "m5": "9d1b63ebffa5363b3e1ddba669941647edddab435785848d90353aef5496ae65"
+  },
+  "matriz_consolidada_sha256": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01",
+  "salidas_sha256": {
+    "H7_C12_integracion_H1_H5_3507.csv": "cc004ee9459036d5ee277dab1247a917f7134f393bde57c3ce38a99bea826564",
+    "H7_C13_resumen_integrado_por_variante.csv": "9c8d8939292d67b465143af33c144f5a585ccfe44d9f4ea7b17c07fedf4d606b"
+  },
+  "limitaciones": [
+    "Intersección descriptiva exploratoria, no prueba confirmatoria global de H7.",
+    "H1, H2 y H4 utilizan criterios consolidados previamente; este script no recalcula sus pruebas originales.",
+    "H3 usa p por permutación y Holm dentro de configuración; no controla búsqueda en 3507 configuraciones.",
+    "H5 usa la convención exploratoria Wilcoxon approx y Holm; no sustituye el protocolo confirmatorio original.",
+    "Las 3507 configuraciones comparten datos y no son independientes.",
+    "El muestreo Dirichlet no demuestra robustez universal sobre el simplex.",
+    "Faltan integración causal temporal y variantes de agregación del capítulo III.",
+    "No se alteran fuentes H1-H6; no se generan SVG."
+  ]
+}

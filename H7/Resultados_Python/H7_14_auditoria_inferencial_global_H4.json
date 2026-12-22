@@ -1,0 +1,52 @@
+{
+  "estado": "H7_14_EXPLORATORIO_NO_REEMPLAZA_H1_H6",
+  "n_configuraciones": 49,
+  "n_contrastes": 196,
+  "n_pares": 3920,
+  "n_semillas": 20,
+  "enumeracion_signos_por_contraste": 1048576,
+  "tolerancia_signflip_abs_sum": 1e-12,
+  "metodo": "exact signflip 2^20, bilateral media, signos compartidos en los 196 contrastes",
+  "multiplicidad": [
+    "Holm por 4",
+    "Holm global 196",
+    "maxT single-step exploratorio"
+  ],
+  "n_H4_wilcoxon": 32,
+  "n_H4_signflip_Holm4": 33,
+  "n_H4_signflip_Holm196": 30,
+  "n_H4_signflip_maxT_exploratory": 30,
+  "n_cambios_contrastes": 2,
+  "n_vectores_unicos": 94,
+  "n_pares_vectores_identicos": 2364,
+  "correlacion_abs_max_fuera_diagonal": 1.0,
+  "fuentes_sha256": {
+    "H7_C24_H4_efectos_pareados_49.csv": "ad93b3e6b1cc7c68ba750f5341a2f965046684ca61d536b6480e4b3b0ee93bf8",
+    "H7_C25_H4_detalle_20_semillas_49.csv": "1d117cf7ec8a8cbead7db58a702b96383e74bbf8f797c871276d50bd3d733e04",
+    "H7_C26_H4_clasificacion_49.csv": "42cd472d5d495a6c827efdfa662c8f5f3505834197793ad813a533d64a545056",
+    "H7_C31_H4_signflip_sensibilidad.csv": "8b7854e797e724aa93141c7ee4c3cf5f9001b0a68e2e3ae1fd40046b696d5d46"
+  },
+  "codigo_sha256": "739ae75b294870183eea124a88815ecebdb33f4377b55490a4e4a590838cdc59",
+  "entorno": {
+    "python": "3.11.7 (v3.11.7:fa7a6f2303, Dec  4 2023, 15:22:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "plataforma": "macOS-13.7.8-x86_64-i386-64bit"
+  },
+  "salidas_sha256": {
+    "H7_C32_H4_196_contrastes_signflip.csv": "2461432abdcb6320d65bb1c144cdbdab1186d9309cb7ad4196c957b931330ed6",
+    "H7_C33_H4_49_decisiones_metodos.csv": "ce1a86d144a76e0044de2d2a139a43a915582883d691f8f9a6dfa4e533e6d67b",
+    "H7_C34_H4_3920_pares_auditoria.csv": "f1a289cca0661f4ab5f9a3c10c786cdb2b45c9ad019d951d3d79eb6ec627ce28",
+    "H7_C35_H4_7_inversiones_validacion.csv": "098f6acb6d9b95fca65ce7da317298f667522e08b0deaffebc96d55d171c81a2"
+  },
+  "advertencias": [
+    "Signflip requiere simetria/intercambiabilidad conjunta de signos bajo H0.",
+    "MaxT single-step requiere supuestos adicionales para control fuerte FWER; diagnostico exploratorio.",
+    "Holm 196 controla FWER si los valores p individuales son validos, incluso con dependencia.",
+    "Signflip de media y Wilcoxon de rangos contrastan propiedades diferentes.",
+    "Los 196 contrastes comparten datos, especialmente accuracy; no son 196 experimentos independientes.",
+    "H7_13 siete inversiones seleccionadas post hoc; H7_14 aplica mismo metodo a todas.",
+    "No se cambian H1-H6 ni los archivos H7 anteriores; no se generan figuras."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "estado": "H7_11_EXPLORATORIO_NO_REEMPLAZA_CONFIRMATORIOS",
+  "fuentes_sha256": {
+    "H1_resultados(1).csv": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+    "H2_original.csv": "0425506dcbace9f0be6aec427bf3f7bc614f2772af2bcdc9f8fd8b1e86c66f96",
+    "H3_original.csv": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+    "H3_levels_original.csv": "12f22898eb82ffa133dff67d13923b43f8ae066d0ff180103a69a2b0ed0d023c",
+    "H4_original.csv": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+    "H5_original.csv": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e",
+    "H7_C14_agregaciones_matematicas_48020.csv": "c7f7b37edcc8689bd015d203c158f89c8c9f84a2b289f8f13610cf4476293283",
+    "H7_C17_auditoria_c1_escala_basal_980.csv": "3185abc2e0c50fa248f0b238c3fdfaeb337fe7fef638186ddd468ef67bd17dc6",
+    "H7_C18_impacto_geometrica_jerarquica_1960.csv": "5ade3f2049e319a07efd797363d34d9366788fcec60e8087fa30c9b8a461269f"
+  },
+  "codigo_sha256": "5ac73dbae76c1218867123498c2fc2e3fbab2b8c2cb9e98845fda4e56a593eb4",
+  "entorno": {
+    "python": "3.11.7 (v3.11.7:fa7a6f2303, Dec  4 2023, 15:22:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "plataforma": "macOS-13.7.8-x86_64-i386-64bit"
+  },
+  "n_configuraciones": 49,
+  "n_pruebas": 1225,
+  "n_sensibilidad": 4,
+  "n_permutaciones_H3": 10000,
+  "semilla_permutaciones": 20261208,
+  "familia_Holm_por_configuracion": {
+    "H1": 3,
+    "H2": 4,
+    "H3": 2,
+    "H4": 4,
+    "H5": 12
+  },
+  "Wilcoxon_H1_H2_H4": "two-sided, scipy method=exact; empates/ceros requieren cautela",
+  "incidencia_H1_historica": "Tabla original H1 informa p_Holm=0.0001435375973558; scipy two-sided exact produce otro valor. Las decisiones coinciden, pero los p historicos NO se reemplazan.",
+  "Wilcoxon_H5": "greater, scipy method=approx, correction=True, zero_method=wilcox; exploratorio",
+  "H3": "28 medias de condiciones; Spearman; 10000 permutaciones bilaterales; Holm 2",
+  "referencia_aritmetica_basal": {
+    "integration": "normalized",
+    "phi0": 0.35,
+    "aggregation": "arithmetic",
+    "H1": true,
+    "H2": true,
+    "H3_kappa": true,
+    "H3_L_positiva_significativa": false,
+    "H4": true,
+    "H5_precedencia_grupal": true,
+    "H5_primera_poda_C": 0.7,
+    "H5_primera_poda_accuracy": 0.8,
+    "cinco_criterios": true,
+    "H3_rho_kappa": 0.6299945265462507,
+    "H3_rho_L": 0.17862201762533486,
+    "H3_p_Holm_kappa": 0.0013998600139986002,
+    "H3_p_Holm_L": 0.3615638436156384
+  },
+  "resultados": {
+    "H1": 49,
+    "H2": 49,
+    "H3_kappa": 49,
+    "H4": 32,
+    "H5_precedencia_grupal": 48,
+    "cinco_criterios": 31
+  },
+  "cambios_decision_numerica": 0,
+  "limitaciones": [
+    "49 configuraciones dependientes, no 49 experimentos independientes.",
+    "Se mantienen pesos iguales; no se evalúa interacción de pesos y agregaciones.",
+    "No se reestiman c2, accuracy ni phi, que permanecen inalterados.",
+    "H1 y H2 conservan sus familias Holm de 3 y 4 contrastes.",
+    "H1: los p historicos no coinciden con Wilcoxon bilateral exacto; el p historico corresponde aproximadamente a cola unilateral con aproximacion normal y correccion. NO se modifica el articulo.",
+    "H3 no exige significación C-L, originalmente no respaldada.",
+    "H4 usa regiones por semilla y Holm en cuatro pruebas.",
+    "H5 precedencia grupal es primer nivel Holm-significativo de C antes de accuracy; no implica precedencia individual.",
+    "H5 usa aproximación Wilcoxon exploratoria; no sustituye el protocolo confirmatorio original.",
+    "H7_10B compara dos rutas solo en H1/H3, phi0=0.35, geométrica/jerárquica.",
+    "La familia Holm se controla dentro de cada configuración, no entre las 49.",
+    "Las variantes de integración causal-temporal y PCA permanecen fuera del alcance.",
+    "No se modifican H1-H6 ni H7 previos; no se generan imágenes."
+  ],
+  "salidas_sha256": {
+    "H7_C20_H1_H5_pruebas_agregaciones.csv": "a3196c2af45ceb7fa3449df57ad09a88b0b961be52670f04dfccd946f0d3d672",
+    "H7_C21_H1_H5_decisiones_49.csv": "ec6793197e29089c77511e29e04e82fae0fa452b66462874e16430d30387f88f",
+    "H7_C22_H1_H3_sensibilidad_numerica.csv": "61bf8a3a9c896c90f608b1adc2b981270e9e2332492fe341ddb32c745716059e",
+    "H7_C23_H1_H5_resumen_por_agregacion.csv": "96a705e247d2d8d7e59afab859705da1f0c124fee92f757c7040cce1e76319ed"
+  }
+}

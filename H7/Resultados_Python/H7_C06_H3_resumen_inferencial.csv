@@ -1,0 +1,8 @@
+integration,phi0,configuraciones,H3_kappa_positiva_Holm,H3_L_positiva_Holm,H3_ambas_positivas_Holm
+normalized,0.1,501,494,31,31
+normalized,0.2,501,491,34,34
+normalized,0.35,501,488,35,35
+normalized,0.5,501,485,36,36
+normalized,0.75,501,482,36,36
+normalized,1.0,501,481,39,39
+ratio,,501,457,46,46

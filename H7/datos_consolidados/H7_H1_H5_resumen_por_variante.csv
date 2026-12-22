@@ -1,0 +1,8 @@
+integration,phi0,configuraciones,H1,H2,H3_ambas_rho_positivas_SOLO_descriptivo,H4,H5_orden_grupal,H1_H2_H4_H5_simultaneos
+normalized,0.1,501,501,501,486,257,315,145
+normalized,0.2,501,501,501,483,283,350,191
+normalized,0.35,501,501,501,479,272,351,185
+normalized,0.5,501,501,501,476,257,349,174
+normalized,0.75,501,501,501,473,232,337,152
+normalized,1.0,501,501,501,469,210,326,127
+ratio,,501,501,501,433,162,308,83

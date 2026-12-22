@@ -1,0 +1,41 @@
+{
+  "estado": "H7_12_EXPLORATORIO_AUDITORIA_NO_CONFIRMATORIA",
+  "seed": 20261208,
+  "bootstrap_resamples": 10000,
+  "bootstrap_method": "percentil pares semilla, 95%, sin correccion BCa",
+  "alpha": 0.05,
+  "n_configuraciones": 49,
+  "n_contrastes_H4": 196,
+  "n_filas_semilla": 3920,
+  "n_inversiones_C_central_vs_high": 7,
+  "n_H4_mantenidas": 32,
+  "historico_H1_p_Holm": 0.0001435375973558,
+  "advertencias": [
+    "Bootstrap percentil descriptivo; no sustituye Holm ni ajusta simultaneidad entre 49 configuraciones.",
+    "Cohen dz y rank-biserial son descriptores; no se usa su signo para sustituir el contraste.",
+    "Wilcoxon SciPy exact con empates o ceros puede no ser una prueba exacta condicional.",
+    "La tabla historica de H1 debe inspeccionarse por separado; el valor historico es una referencia, no fuente modificada.",
+    "No se alteran H1-H6, H7_10, H7_10B ni H7_11; no se generan figuras."
+  ],
+  "fuentes_sha256": {
+    "H1_resultados(1).csv": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+    "H4_original.csv": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+    "H7_C14_agregaciones_matematicas_48020.csv": "c7f7b37edcc8689bd015d203c158f89c8c9f84a2b289f8f13610cf4476293283",
+    "H7_C20_H1_H5_pruebas_agregaciones.csv": "a3196c2af45ceb7fa3449df57ad09a88b0b961be52670f04dfccd946f0d3d672",
+    "H7_C21_H1_H5_decisiones_49.csv": "ec6793197e29089c77511e29e04e82fae0fa452b66462874e16430d30387f88f"
+  },
+  "codigo_sha256": "2692831f0d138ad84007155284fe9826fab65f01a71dc90ae8a5f172effa4cca",
+  "entorno": {
+    "python": "3.11.7 (v3.11.7:fa7a6f2303, Dec  4 2023, 15:22:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "platform": "macOS-13.7.8-x86_64-i386-64bit"
+  },
+  "salidas_sha256": {
+    "H7_C24_H4_efectos_pareados_49.csv": "ad93b3e6b1cc7c68ba750f5341a2f965046684ca61d536b6480e4b3b0ee93bf8",
+    "H7_C25_H4_detalle_20_semillas_49.csv": "1d117cf7ec8a8cbead7db58a702b96383e74bbf8f797c871276d50bd3d733e04",
+    "H7_C26_H4_clasificacion_49.csv": "42cd472d5d495a6c827efdfa662c8f5f3505834197793ad813a533d64a545056",
+    "H7_C27_H1_protocolo_historico.csv": "a03e343ea88d38048bcca7f3d215f3fdf9b25f24de837a4b1f096374555ad840"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "estado": "H7_10_AUDITORIA_MATEMATICA_NO_PRUEBA_INFERENCIAL",
+  "n_registros_fuente": 980,
+  "n_combinaciones_integracion_agregacion": 49,
+  "n_filas_detalle": 48020,
+  "n_filas_resumen": 245,
+  "integraciones": [
+    "normalized phi0=0.1",
+    "normalized phi0=0.2",
+    "normalized phi0=0.35",
+    "normalized phi0=0.5",
+    "normalized phi0=0.75",
+    "normalized phi0=1.0",
+    "ratio"
+  ],
+  "agregaciones": [
+    "arithmetic",
+    "quadratic",
+    "geometric",
+    "harmonic",
+    "minimum",
+    "penalized",
+    "hierarchical"
+  ],
+  "pesos": "iguales (0.2 cada componente); penalizada y jerarquica no ponderadas por definicion",
+  "max_error_reproduccion_C": 2.220446049250313e-16,
+  "max_error_reproduccion_Cg": 1.0103029524088925e-14,
+  "filas_originales_con_algun_componente_cero": 238,
+  "fuentes": {
+    "H1_resultados(1).csv": {
+      "sha256": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+      "n_filas": 40,
+      "error_max_C_original": 2.220446049250313e-16,
+      "error_max_Cg_original": 1.6653345369377348e-16
+    },
+    "H2_original.csv": {
+      "sha256": "0425506dcbace9f0be6aec427bf3f7bc614f2772af2bcdc9f8fd8b1e86c66f96",
+      "n_filas": 60,
+      "error_max_C_original": 2.220446049250313e-16,
+      "error_max_Cg_original": 4.836409051023338e-15
+    },
+    "H3_original.csv": {
+      "sha256": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+      "n_filas": 580,
+      "error_max_C_original": 2.220446049250313e-16,
+      "error_max_Cg_original": 7.813194535799539e-15
+    },
+    "H4_original.csv": {
+      "sha256": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+      "n_filas": 160,
+      "error_max_C_original": 1.1102230246251565e-16,
+      "error_max_Cg_original": 1.0103029524088925e-14
+    },
+    "H5_original.csv": {
+      "sha256": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e",
+      "n_filas": 140,
+      "error_max_C_original": 1.1102230246251565e-16,
+      "error_max_Cg_original": 1.797173521111972e-15
+    }
+  },
+  "restricciones": [
+    "No se realizan pruebas de hipotesis ni se reevalua H1-H5 en este paso.",
+    "Las 49 combinaciones no son experimentos independientes.",
+    "La variante causal-temporal requiere estados temporales; no se estima.",
+    "La variante PCA exige protocolo de ajuste fijo; no se calcula.",
+    "No se infiere un peso optimo ni una escala optima.",
+    "Los experimentos H1-H5 pueden compartir registros; no se consideran independientes.",
+    "Los indices con distintas agregaciones no son automaticamente intercambiables.",
+    "No se generan SVG y no se modifican fuentes ni salidas anteriores."
+  ],
+  "salidas_sha256": {
+    "H7_C14_agregaciones_matematicas_48020.csv": "c7f7b37edcc8689bd015d203c158f89c8c9f84a2b289f8f13610cf4476293283",
+    "H7_C15_resumen_agregaciones.csv": "8cd34a75b92c2215c47bad886c93d080d36c429d5d6f5d259a16f3673ba01300",
+    "H7_C16_catalogo_viabilidad_matematica.csv": "56951d4dc645e2522454e8e741f9d305fa5d17d33311524283bfacc9cc56c4f5"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "estado": "INFERENCIA_H3_EXPLORATORIA_H7_NO_DICTAMEN_FINAL",
+  "n_configuraciones": 3507,
+  "n_condiciones_independientes_analiticas": 28,
+  "n_registros_originales": 580,
+  "n_registros_analiticos": 560,
+  "n_permutaciones": 10000,
+  "n_bootstrap_referencia": 10000,
+  "semilla_permutaciones": 20261208,
+  "semilla_bootstrap": 20261209,
+  "pruebas": "dos contrastes bilaterales, permutacion compartida, correccion Holm por configuracion",
+  "sha256_fuentes": {
+    "H3": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+    "H3_levels": "12f22898eb82ffa133dff67d13923b43f8ae066d0ff180103a69a2b0ed0d023c",
+    "matriz": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01"
+  },
+  "referencia": [
+    {
+      "asociacion": "C-kappa",
+      "rho": 0.6299945265462508,
+      "p_permutacion": 0.0006999300069993001,
+      "p_Holm": 0.0013998600139986002,
+      "IC95_inferior": 0.3318232536221527,
+      "IC95_superior": 0.823055159219145
+    },
+    {
+      "asociacion": "C-L",
+      "rho": 0.17862201762533486,
+      "p_permutacion": 0.3615638436156384,
+      "p_Holm": 0.3615638436156384,
+      "IC95_inferior": -0.25291893127230913,
+      "IC95_superior": 0.5441840545572225
+    }
+  ],
+  "totales": {
+    "H3_kappa_positiva_Holm": 3378,
+    "H3_L_positiva_Holm": 257,
+    "H3_ambas_positivas_Holm": 257
+  },
+  "advertencias": [
+    "Los p de la referencia pueden diferir de los originales por el generador de permutaciones y semilla.",
+    "Los intervalos bootstrap recalculados NO sustituyen los intervalos originales H3.",
+    "Las 3507 configuraciones no son experimentos independientes.",
+    "La correccion Holm solo cubre los dos contrastes H3 dentro de cada configuracion; no corrige seleccion entre 3507 configuraciones.",
+    "La intercambiabilidad de condiciones experimentales no esta demostrada.",
+    "H3 original obtuvo apoyo para C-kappa, pero no para C-L: no declarar H3 integralmente confirmada.",
+    "Faltan variantes causales y otras agregaciones matematicas de H7.",
+    "No se modifica ningun archivo H1-H6 ni se generan SVG."
+  ],
+  "sha256_salidas": {
+    "H7_C05_H3_inferencia_3507.csv": "6ef66b1bce6dd966e5d0b18ff22635d7aa1afc7ca877b3e7b916fe2bf4268145",
+    "H7_C06_H3_resumen_inferencial.csv": "6c90a329f176b476f4d7d455cac69f546dc68ed550bb374857d914ea81b69cb1",
+    "H7_C07_H3_bootstrap_referencia.csv": "45791ff776ceb7499c61585e6d3ce3197ab6edf9c2b6027d5a5cda3525524d89"
+  }
+}

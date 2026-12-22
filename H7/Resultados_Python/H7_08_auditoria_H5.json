@@ -1,0 +1,60 @@
+{
+  "estado": "H7_H5_SENSIBILIDAD_EXPLORATORIA_NO_CONFIRMACION",
+  "hipotesis": "H7: robustez H1-H5 frente a lambda_k, phi0 y variante de integracion",
+  "n_configuraciones": 3507,
+  "n_semillas": 20,
+  "n_niveles_poda": 6,
+  "n_contrastes_Holm_por_configuracion": 12,
+  "prueba": "Wilcoxon unilateral greater; zero_method wilcox; correction True; method approx",
+  "criterio_grupal": "primera poda significativa C estrictamente menor que primera poda significativa accuracy",
+  "criterio_individual": "primera poda con disminucion observada C estrictamente menor que accuracy por semilla; descriptivo",
+  "comparacion_matriz_previa": {
+    "primer_C": true,
+    "primer_accuracy": true,
+    "criterio_grupal": true
+  },
+  "totales": {
+    "precedencia_grupal_Holm": 2336,
+    "mayoria_estricta_individual_11_de_20": 1339,
+    "unanimidad_individual_20_de_20": 0
+  },
+  "referencia_pesos_iguales_phi0_035": {
+    "integration": "normalized",
+    "phi0": 0.35,
+    "weight_id": "equal",
+    "lambda1": 0.2,
+    "lambda2": 0.2,
+    "lambda3": 0.2,
+    "lambda4": 0.2,
+    "lambda5": 0.2,
+    "H5_primera_poda_C_Holm": 0.7,
+    "H5_primera_poda_accuracy_Holm": 0.8,
+    "H5_precedencia_grupal_Holm": true,
+    "H5_semillas_C_antes_accuracy": 10,
+    "H5_semillas_C_igual_accuracy": 7,
+    "H5_semillas_C_despues_accuracy": 3,
+    "H5_semillas_sin_ambos_descensos": 0,
+    "H5_fraccion_semillas_C_antes_accuracy": 0.5,
+    "H5_todas_20_semillas_C_antes_accuracy": false,
+    "H5_mayoria_estricta_11_de_20": false
+  },
+  "fuentes_sha256": {
+    "H5_original.csv": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e",
+    "H7_H1_H5_matriz_consolidada.csv": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01"
+  },
+  "advertencias": [
+    "El análisis individual es descriptivo, no prueba inferencial de precedencia.",
+    "La primera disminución observada puede ser muy sensible al ruido.",
+    "Las 3507 configuraciones comparten los mismos datos y no son independientes.",
+    "El procedimiento Wilcoxon approx conserva la convención exploratoria anterior; no sustituye el protocolo confirmatorio original.",
+    "No se corrige selección entre las 3507 configuraciones.",
+    "No se incluyen integración causal-temporal ni agregaciones alternativas.",
+    "No se modifican H1-H6 ni se generan imágenes."
+  ],
+  "salidas_sha256": {
+    "H7_C08_H5_robustez_3507.csv": "6da895ed6c4673eac94855dc8859f231314736f1526742302ba1d1986c2afc17",
+    "H7_C09_H5_resumen_por_variante.csv": "4b46522270dbb30424516730b31259d59a6768e3eace784c16a38744db04ce48",
+    "H7_C10_H5_precedencia_individual_por_semilla.csv": "54025d2ecc8f34173b1b7663e03b5c66e70b458edd0e3f6d9e4dbf9ea2ccdaac",
+    "H7_C11_H5_pruebas_Holm_3507.csv": "fe5c87390d641f5b8204cbd2487ff2af47c2e5876a48cd1338fbe3a49057eb31"
+  }
+}

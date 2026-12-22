@@ -1,0 +1,95 @@
+{
+  "estado": "H7_10B_AUDITORIA_NUMERICA_NO_INFERENCIAL",
+  "phi0_basal": 0.35,
+  "tolerancia_de_reporte_abs": 1e-12,
+  "fuentes": {
+    "H1_resultados(1).csv": {
+      "sha256": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+      "filas": 40
+    },
+    "H2_original.csv": {
+      "sha256": "0425506dcbace9f0be6aec427bf3f7bc614f2772af2bcdc9f8fd8b1e86c66f96",
+      "filas": 60
+    },
+    "H3_original.csv": {
+      "sha256": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+      "filas": 580
+    },
+    "H4_original.csv": {
+      "sha256": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+      "filas": 160
+    },
+    "H5_original.csv": {
+      "sha256": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e",
+      "filas": 140
+    }
+  },
+  "H7_C14_sha256": "c7f7b37edcc8689bd015d203c158f89c8c9f84a2b289f8f13610cf4476293283",
+  "filas_c1": 980,
+  "filas_impacto": 1960,
+  "filas_resumen": 10,
+  "estadisticas": {
+    "c1_naive_vs_original": {
+      "max_abs": 1.1102230246251565e-16,
+      "mean_abs": 4.531522549490435e-19,
+      "n_abs_gt_1e_12": 0,
+      "n_abs_gt_1e_15": 0,
+      "n_exact_nonzero": 4
+    },
+    "c1_expm1_vs_original": {
+      "max_abs": 1.1102230246251565e-16,
+      "mean_abs": 2.805668669128708e-17,
+      "n_abs_gt_1e_12": 0,
+      "n_abs_gt_1e_15": 0,
+      "n_exact_nonzero": 545
+    },
+    "c1_naive_vs_expm1": {
+      "max_abs": 1.1102230246251565e-16,
+      "mean_abs": 2.794339862754982e-17,
+      "n_abs_gt_1e_12": 0,
+      "n_abs_gt_1e_15": 0,
+      "n_exact_nonzero": 544
+    },
+    "agregacion_original_vs_H7_C14": {
+      "max_abs": 1.0158540675320182e-14,
+      "mean_abs": 2.5494968968527407e-16,
+      "n_abs_gt_1e_12": 0,
+      "n_abs_gt_1e_15": 139,
+      "n_exact_nonzero": 1146
+    },
+    "agregacion_naive_vs_H7_C14": {
+      "max_abs": 1.0158540675320182e-14,
+      "mean_abs": 2.5489304565340543e-16,
+      "n_abs_gt_1e_12": 0,
+      "n_abs_gt_1e_15": 139,
+      "n_exact_nonzero": 1146
+    },
+    "agregacion_expm1_vs_H7_C14": {
+      "max_abs": 1.9998395427891081e-07,
+      "mean_abs": 1.1466695221811523e-09,
+      "n_abs_gt_1e_12": 41,
+      "n_abs_gt_1e_15": 180,
+      "n_exact_nonzero": 1197
+    },
+    "agregacion_expm1_vs_naive": {
+      "max_abs": 1.9998395427893792e-07,
+      "mean_abs": 1.146669279282093e-09,
+      "n_abs_gt_1e_12": 41,
+      "n_abs_gt_1e_15": 41,
+      "n_exact_nonzero": 498
+    }
+  },
+  "advertencias": [
+    "No se cambia H7_10, no se sobrescriben fuentes ni resultados previos.",
+    "La discrepancia entre rutas numéricas no demuestra por sí sola qué versión del programa produjo H7_C14.",
+    "1-exp presenta cancelación para phi muy pequeño; -expm1 reduce esa cancelación.",
+    "Los c1 originales son referencias históricas, no verdad de precisión arbitraria.",
+    "No se ejecutan pruebas de H1-H5 ni se concluye sobre H7.",
+    "No se generan SVG ni imágenes."
+  ],
+  "salidas_sha256": {
+    "H7_C17_auditoria_c1_escala_basal_980.csv": "3185abc2e0c50fa248f0b238c3fdfaeb337fe7fef638186ddd468ef67bd17dc6",
+    "H7_C18_impacto_geometrica_jerarquica_1960.csv": "5ade3f2049e319a07efd797363d34d9366788fcec60e8087fa30c9b8a461269f",
+    "H7_C19_resumen_discrepancias_numericas.csv": "791855a51b3dfa0856a0ed6157d2a592419c69d110dbf9b4666baafde30916b6"
+  }
+}

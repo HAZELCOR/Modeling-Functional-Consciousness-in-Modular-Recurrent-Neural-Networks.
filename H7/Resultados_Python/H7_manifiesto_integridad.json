@@ -1,0 +1,29 @@
+{
+  "estado": "COMPUTACIONAL_EXPLORATORIO_NO_CONFIRMATORIO",
+  "hipotesis": "H7 robustez H1-H5",
+  "configuraciones": 3507,
+  "datos_originales_sha256": {
+    "H1": "ff4f0227006f6929d7270ccc0d4f94e7e6848cad31dcb442d7b2fc86625d5bf5",
+    "H2": "0425506dcbace9f0be6aec427bf3f7bc614f2772af2bcdc9f8fd8b1e86c66f96",
+    "H3": "f365532b24165e676fa61b21f9faff77d9ddcfa00ededb3fc9428e68bfec2a84",
+    "H3_levels": "12f22898eb82ffa133dff67d13923b43f8ae066d0ff180103a69a2b0ed0d023c",
+    "H4": "3c3e1ca18561687937e3245d83d093717655a0b8065008c9f4f6f82a3e84c502",
+    "H5": "f549c7d07eb4eebdae44676e517aff0823212a54a994e8be9a4dbbda9bbba04e"
+  },
+  "matriz_sha256": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01",
+  "resultados_csv_sha256": {
+    "H7_C01_matriz_3507_configuraciones.csv": "d1ab180335a835f4e509323f959a5053ae1eef3640d51284bc0443ecb073ed01",
+    "H7_C02_criterios_exploratorios.csv": "22115d8dd5771774708e076e13d5304f9d69227ad1654ec12645043829096285",
+    "H7_C03_por_variante_phi0.csv": "4e93464637e24612d8469216ea4d0b2057a743a19cb86d5602c966e9a86e0659",
+    "H7_C04_pesos_iguales.csv": "a9ee6ea6e05a5148335f63376792dbaed690185560ed5e161de62df88209c38f"
+  },
+  "restricciones": [
+    "No se crean SVG: las figuras las elegirá primero el investigador.",
+    "No se ejecutan pruebas inferenciales nuevas.",
+    "H3: signo descriptivo no equivale a significación.",
+    "H5: precedencia grupal no equivale a precedencia individual.",
+    "Faltan integración causal temporal y agregaciones alternativas.",
+    "Los datos originales no se modifican.",
+    "No se modifican los resultados del artículo H1-H6."
+  ]
+}

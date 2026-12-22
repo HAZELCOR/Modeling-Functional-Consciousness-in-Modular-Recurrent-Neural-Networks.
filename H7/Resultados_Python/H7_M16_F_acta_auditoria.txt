@@ -1,0 +1,20 @@
+H7_16 - ACTA DE CONSOLIDACION DE EVIDENCIA EXPLORATORIA
+No modifica H1-H6. No se crean carpetas ni se sobrescriben archivos.
+Entrada Python: /Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H7/Resultados_Python
+Entrada R: /Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H7/Resultados_R
+H7_09: 3507 configuraciones, cinco criterios simultaneos 1050.
+H7_11: 49 configuraciones, cinco criterios simultaneos 31 (Wilcoxon-Holm4).
+H4 Wilcoxon-Holm4 32/49; signflip-Holm4 33/49; signflip-Holm196 30/49.
+H7_15: 196 valores p y Holm R-Python coincidentes dentro de 1e-12.
+Discrepancias reales decisiones H4 R-Python: Holm4=0; Holm196=0.
+El informe historico H7_15 que indica 49 discordancias por familia contiene un error de comparacion booleana; conservarlo intacto.
+24/196 recuentos de signos dependen de tolerancia numerica; 49 contrastes con rangos absolutos empatados.
+Las 7 inversiones H7_12 estan en E; C30 incluye ademas un caso control no inversion.
+Los criterios conjuntos derivados con H4 signflip son ANALISIS EXPLORATORIOS DE SENSIBILIDAD, no nuevas confirmaciones.
+No equiparar 3507 y 49 configuraciones; no interpretar configuraciones dependientes como replicaciones independientes.
+H3_L no forma parte del criterio historico confirmado; conservar su no significacion historica.
+Signflip requiere supuestos de simetria/intercambiabilidad de signos; reproducibilidad computacional no los prueba.
+Holm4 y Holm196 representan familias diferentes; no seleccionar retrospectivamente la mas favorable.
+Los intervalos bootstrap no definen por si solos equivalencia sustantiva.
+PCA y variante causal-temporal no evaluadas en la malla actual.
+Salidas maestras destinadas a graficos Python y tablas R; no son figuras ni resultados confirmatorios nuevos.

@@ -1,0 +1,8 @@
+integration,phi0,configuraciones,precedencia_grupal_Holm,mayoria_individual_11_de_20,unanimidad_individual_20_de_20,media_fraccion_individual,min_fraccion_individual,max_fraccion_individual
+normalized,0.1,501,315,173,0,0.49640718562874253,0.45,0.6
+normalized,0.2,501,350,204,0,0.5065868263473055,0.45,0.6
+normalized,0.35,501,351,204,0,0.5085828343313373,0.45,0.6
+normalized,0.5,501,349,200,0,0.5069860279441117,0.45,0.6
+normalized,0.75,501,337,192,0,0.5030938123752495,0.45,0.6
+normalized,1.0,501,326,183,0,0.49990019960079846,0.45,0.6
+ratio,,501,308,183,0,0.49990019960079846,0.45,0.6

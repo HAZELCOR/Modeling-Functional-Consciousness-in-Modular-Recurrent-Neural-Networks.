@@ -1,0 +1,20 @@
+diseno,fuente,criterio,n_configuraciones,n_favorables,n_no_favorables,porcentaje_malla,naturaleza,advertencia
+H7_09_pesos_integracion,H7_C12,H1,3507,3507,0,100,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H2,3507,3507,0,100,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H3_kappa,3507,3378,129,96.321642429999997,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H3_L_diagnostico_no_confirmatorio,3507,257,3250,7.3282007399999998,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H4,3507,1673,1834,47.70459082,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H5_precedencia_grupal,3507,2336,1171,66.60963787,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_09_pesos_integracion,H7_C12,H7_cinco_criterios_conjuntos,3507,1050,2457,29.940119760000002,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H1,49,49,0,100,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H2,49,49,0,100,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H3_kappa,49,49,0,100,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H3_L_diagnostico_no_confirmatorio,49,0,49,0,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H4_Wilcoxon_Holm4,49,32,17,65.306122450000004,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C33+R02,H4_signflip_Holm4,49,33,16,67.346938780000002,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C33+R02,H4_signflip_Holm196,49,30,19,61.224489800000001,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C33,H4_signflip_maxT_exploratorio,49,30,19,61.224489800000001,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H5_precedencia_grupal,49,48,1,97.959183670000002,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,H7_C21,H7_cinco_criterios_conjuntos_Wilcoxon,49,31,18,63.265306119999998,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,DERIVADO,H7_cinco_criterios_conjuntos_signflip_Holm4,49,32,17,65.306122450000004,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6
+H7_11_a_15_agregaciones_integracion,DERIVADO,H7_cinco_criterios_conjuntos_signflip_Holm196,49,30,19,61.224489800000001,EXPLORATORIA,No inferir independencia entre configuraciones ni mezclar denominadores; no modifica H1-H6

@@ -1,0 +1,43 @@
+{
+  "version": "H7_16_v1",
+  "input_sha256": {
+    "H7_C12_integracion_H1_H5_3507.csv": "cc004ee9459036d5ee277dab1247a917f7134f393bde57c3ce38a99bea826564",
+    "H7_C21_H1_H5_decisiones_49.csv": "ec6793197e29089c77511e29e04e82fae0fa452b66462874e16430d30387f88f",
+    "H7_C24_H4_efectos_pareados_49.csv": "ad93b3e6b1cc7c68ba750f5341a2f965046684ca61d536b6480e4b3b0ee93bf8",
+    "H7_C30_H4_mecanismos_inversiones.csv": "50724f74c637f06e3a6588b1aed515eb5b62d61f6094ff5e107f248a8849d3b6",
+    "H7_C32_H4_196_contrastes_signflip.csv": "2461432abdcb6320d65bb1c144cdbdab1186d9309cb7ad4196c957b931330ed6",
+    "H7_C33_H4_49_decisiones_metodos.csv": "ce1a86d144a76e0044de2d2a139a43a915582883d691f8f9a6dfa4e533e6d67b",
+    "H7_C35_H4_7_inversiones_validacion.csv": "098f6acb6d9b95fca65ce7da317298f667522e08b0deaffebc96d55d171c81a2",
+    "H7_R01_196_signflip_independiente.csv": "afa378b16b4297354c2c0f6ece1b4b3b122353b6d6b9aa05eb2d47df086f672e",
+    "H7_R02_49_decisiones_independientes.csv": "5023b69693610e42ef81202a0bd2d58acfac0e9f2a172108f7d876f4b0b9eba3"
+  },
+  "output_sha256": {
+    "H7_M16_A_malla_pesos_3507.csv": "0ee3926001610d5185697756263231750fc8983b319251b411de494b8e2e9a2a",
+    "H7_M16_B_malla_agregaciones_49.csv": "7bb378de2c11afe866eb903aa5e67b61578344a373287dd3185c26620ad763f3",
+    "H7_M16_C_contrastes_H4_196.csv": "9005e504983961952dc8be1c1fabbf4eece50300ac311f25de2a797e926b642c",
+    "H7_M16_D_evidencia_conjunta.csv": "07e7dd880bae065710ac3a6f598a700fbc36f45cd5a28f944c5d7abbfe0b6e30",
+    "H7_M16_E_inversiones_H4_7.csv": "425d059d31c8db368a8178e2483763c6a01c5b5bf1d014350c6f90ce196004fe",
+    "H7_M16_F_acta_auditoria.txt": "fd665821607a1b28ccef7ec788e2a1269745557554e33bbfc1bc219f586e9a95"
+  },
+  "rows": {
+    "H7_M16_A_malla_pesos_3507.csv": 3507,
+    "H7_M16_B_malla_agregaciones_49.csv": 49,
+    "H7_M16_C_contrastes_H4_196.csv": 196,
+    "H7_M16_D_evidencia_conjunta.csv": 19,
+    "H7_M16_E_inversiones_H4_7.csv": 7
+  },
+  "verified": {
+    "p_R_Python_max_abs": 4.996003610813204e-16,
+    "holm4_R_Python_max_abs": 4.996003610813204e-16,
+    "holm196_R_Python_max_abs": 5.551115123125783e-16,
+    "H4_decision_discrepancies_holm4": 0,
+    "H4_decision_discrepancies_holm196": 0,
+    "n_tolerance_sensitive": 24
+  },
+  "warnings": [
+    "exploratory",
+    "different_grid_denominators",
+    "no_H1_H6_modification",
+    "inferential_assumptions_not_proven"
+  ]
+}
