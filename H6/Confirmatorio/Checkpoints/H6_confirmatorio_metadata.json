@@ -1,0 +1,36 @@
+{
+  "completed": true,
+  "hypothesis_confirmed": null,
+  "statistical_inference_pending": true,
+  "audit_pass": true,
+  "audit_sha256": "2d2b89334ee2861387c31098bf85854992fe826978e4ba14af564af6fd294356",
+  "n_training_runs": 120,
+  "n_selected_models": 40,
+  "n_training_steps": 360000,
+  "n_cases": 40,
+  "counts": {
+    "resultados": 320,
+    "amplitud": 3200,
+    "predicciones": 192000,
+    "curvas": 14520,
+    "seleccion": 40,
+    "umbrales": 80,
+    "desarrollo": 480,
+    "patrones": 20
+  },
+  "development_pass": 37,
+  "test_pass": 37,
+  "excluded_cases": 0,
+  "protocol_sha256": "c35ece862ee55f26922832e19ea54f53df947bace7500ee69f4ee6727957c9e6",
+  "source_hashes_unchanged": true,
+  "output_sha256": {
+    "resultados": "a69c43fec2496e83e4ed06c3e43f5250c0c0aa3f03a819241dc2ca11981dea0c",
+    "amplitud": "80050a1345f76dd1fa46f4d8d588087a7cf92ff8186df4a84a052df8cd5c1d47",
+    "predicciones": "a8c2cff591473e53cfe9f269f393f9ef5483fa2299da1972b8db22cf7f577fde",
+    "curvas": "ae71800a3263df1eedb89403870b838ded3f3c36f08a02e4625bc8aa911dac16",
+    "seleccion": "97a4f6027687f23de46221ba3f13e36d23f87c62b6979e9d8bd080d5a1fab162",
+    "umbrales": "9a5d26d0de2fcd9998afaadb91c0598279b7a188220e9413e08c5eef88bfcc0c",
+    "desarrollo": "1cc4b8fb1ea6a1565520777b05fa37c36949dd28ac3f54e4c2fae95307d7e7b1",
+    "patrones": "cf282dfecccb3b6140b340fb3f66f35bb38f12f480836648f1785dbf744af694"
+  }
+}

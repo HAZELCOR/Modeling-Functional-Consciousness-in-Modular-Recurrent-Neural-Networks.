@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "n_cases": 40,
+  "n_results": 320,
+  "n_amplitude_records": 3200,
+  "n_predictions": 192000,
+  "n_selections": 40,
+  "n_thresholds": 80,
+  "n_development_records": 480,
+  "n_curve_records": 14520,
+  "duplicates": 0,
+  "prediction_metrics_reconstructed": true,
+  "labels_reproduced": true,
+  "selection_reconstructed": true,
+  "C_and_Cg_reconstructed": true,
+  "crossings_reconstructed": true,
+  "weights_counts_checked": true,
+  "protocol_sha256": "c35ece862ee55f26922832e19ea54f53df947bace7500ee69f4ee6727957c9e6"
+}
