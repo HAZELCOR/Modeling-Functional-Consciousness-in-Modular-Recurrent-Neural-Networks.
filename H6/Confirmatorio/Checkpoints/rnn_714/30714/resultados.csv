@@ -1,0 +1,5 @@
+arquitectura,seed,init_seed,step,conjunto,accuracy_global,balanced_accuracy_global,nll_global,accuracy_supraliminal,balanced_accuracy_supraliminal,recall_min_supraliminal,cumple,recall_supraliminal_0,recall_supraliminal_1,recall_supraliminal_2,recall_supraliminal_3,cm_sup_0_0,cm_sup_0_1,cm_sup_0_2,cm_sup_0_3,cm_sup_1_0,cm_sup_1_1,cm_sup_1_2,cm_sup_1_3,cm_sup_2_0,cm_sup_2_1,cm_sup_2_2,cm_sup_2_3,cm_sup_3_0,cm_sup_3_1,cm_sup_3_2,cm_sup_3_3
+rnn,714,30714,1000,desarrollo,0.47,0.4689114915911323,1.073365330696106,0.5111111111111111,0.5,0.0,0,0.0,1.0,1.0,0.0,0,42,0,0,0,52,0,0,0,0,40,0,0,46,0,0
+rnn,714,30714,1500,desarrollo,0.46166666666666667,0.47982503607503607,1.1483969688415527,0.45555555555555555,0.5,0.0,0,1.0,0.0,1.0,0.0,42,0,0,0,52,0,0,0,0,0,40,0,46,0,0,0
+rnn,714,30714,2000,desarrollo,0.6733333333333333,0.7002838748909108,0.7250950336456299,0.7111111111111111,0.75,0.0,0,1.0,0.0,1.0,1.0,42,0,0,0,52,0,0,0,0,0,40,0,0,0,0,46
+rnn,714,30714,3000,desarrollo,0.675,0.7018021406681586,0.6906155347824097,0.7111111111111111,0.75,0.0,0,1.0,0.0,1.0,1.0,42,0,0,0,52,0,0,0,0,0,40,0,0,0,0,46
