@@ -1,0 +1,5 @@
+"arquitectura","umbral","n_total","C_primero","accuracy_primero","simultaneo","sin_cruce","baseline_invalido","n_binomial","proporcion_C_primero","IC95_inferior","IC95_superior","p_binomial","caracter"
+"rnn",0.9,20,2,12,6,0,0,14,0.142857142857143,0.0177945154831915,0.428129160909699,0.99908447265625,"exploratorio"
+"rnn_refinada",0.9,20,3,8,9,0,0,11,0.272727272727273,0.0602177341729066,0.609742559572421,0.96728515625,"exploratorio"
+"rnn",0.95,20,2,12,6,0,0,14,0.142857142857143,0.0177945154831915,0.428129160909699,0.99908447265625,"exploratorio"
+"rnn_refinada",0.95,20,4,6,10,0,0,10,0.4,0.121552258119827,0.737621923393055,0.828125,"exploratorio"

@@ -1,0 +1,3 @@
+"arquitectura","n_semillas","n_inicios","n_inicios_cumplen","desarrollo_cumplen","test_cumplen","ambos_cumplen"
+"rnn",20,60,40,20,20,20
+"rnn_refinada",20,60,39,17,17,17
