@@ -1,0 +1,62 @@
+{
+  "mode": "completo",
+  "passed": true,
+  "documental_pass": true,
+  "computational_pass": true,
+  "full_reproducibility_pass": true,
+  "started_utc": "20261203T035327323585Z",
+  "source": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H6/Confirmatorio",
+  "output": "/Users/user/Downloads/Proyecto_IEEE_Final/04_Respaldos/Proyecto_IEEE/02_Data/H6/Auditoria_Confirmatoria/completo_20261203T035327323585Z",
+  "auditor_sha256": "4c71a65dfef4ffe057351b2efb86f034a2e3300637ec3ec04bc45aba98e58b56",
+  "tolerances": {
+    "atol": 1e-07,
+    "rtol": 1e-06,
+    "nll_atol": 3e-06,
+    "label_disagreements_allowed": 0
+  },
+  "counts_documental": {
+    "resultados": 320,
+    "amplitud": 3200,
+    "predicciones": 192000,
+    "curvas": 14520,
+    "seleccion": 40,
+    "umbrales": 80,
+    "desarrollo": 480,
+    "patrones": 20
+  },
+  "progress": {
+    "models_checked": 120,
+    "development_predictions_checked": 288000,
+    "development_predictions_replayed": 72000,
+    "conditions_replayed": 320,
+    "test_predictions_replayed": 192000,
+    "cases_replayed": 40
+  },
+  "hypothesis_confirmed": null,
+  "statistical_inference_pending": true,
+  "environment": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "torch": "2.2.2",
+    "scipy": "1.12.0",
+    "scikit_learn": "1.4.2",
+    "platform": "macOS-13.7.8-x86_64-i386-64bit",
+    "machine": "x86_64"
+  },
+  "limitations": [
+    "No se repite el entrenamiento.",
+    "Solo pesos finales disponibles; los pasos 1000, 1500 y 2000 se auditan desde las predicciones archivadas, no desde pesos históricos.",
+    "Se reutilizan las ecuaciones originales de cmodel.py; no constituye validación independiente de la teoría.",
+    "Una auditoría no establece respaldo estadístico de H6."
+  ],
+  "protocol_sha256": "c35ece862ee55f26922832e19ea54f53df947bace7500ee69f4ee6727957c9e6",
+  "certificate_match": true,
+  "finished_utc": "2026-12-03T03:56:13.210081+00:00",
+  "n_incidents": 0,
+  "output_sha256": {
+    "H6_auditoria_archivos.csv": "74da7ed5c798f14819fa122f2d4d16146f01f76da20048946009fdf6ece61793",
+    "H6_auditoria_incidencias.csv": "8d6eb8d0bc67b65ab18e99f58b2e3d0fa75cf36483a71b1a5ef967c78a2d2455",
+    "H6_auditoria_modelos.csv": "777344c4da7e7df29b6df9824178ce903de8943b62c99fab7d2780d3ca651ea7",
+    "H6_auditoria_reproducibilidad.csv": "230944df8c5d72a32cc088cfe872b6a41597936741b7d8ade799acba10c99720"
+  }
+}
