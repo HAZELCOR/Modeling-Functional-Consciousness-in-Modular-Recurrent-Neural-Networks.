@@ -1,0 +1,11 @@
+{
+  "arquitectura": "rnn",
+  "seed": 706,
+  "init_seed": 30706,
+  "n_inicios": 3,
+  "n_inicios_cumplen": 1,
+  "desarrollo_cumple": 1,
+  "desarrollo_accuracy": 0.9183333333333333,
+  "desarrollo_balanced_sup": 1.0,
+  "desarrollo_recall_min": 1.0
+}
