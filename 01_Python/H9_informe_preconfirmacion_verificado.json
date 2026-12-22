@@ -1,0 +1,88 @@
+{
+  "source_dir": "/mnt/data/H9_revision_codigo",
+  "sha256": {
+    "cmodel.py": "46df398e2424b118fab10948752ddda3b6098f1041bba81c9f00a8388a331042",
+    "pci.py": "6a24d99c86df88fadb8b566b110235fde005c958bd7244ac00cc053db94562f3",
+    "experiments.py": "df5d684c01412d00db4939966834a9c987cfccab8d880667ef39ba466b335591"
+  },
+  "checks": {
+    "import_cmodel": {
+      "pass": true,
+      "detail": "/mnt/data/H9_revision_codigo/cmodel.py"
+    },
+    "import_pci": {
+      "pass": true,
+      "detail": "/mnt/data/H9_revision_codigo/pci.py"
+    },
+    "import_experiments": {
+      "pass": true,
+      "detail": "/mnt/data/H9_revision_codigo/experiments.py"
+    },
+    "gi_config_1_5": {
+      "pass": true,
+      "detail": "base=1.0, intervenido=1.5"
+    },
+    "gi_misma_W": {
+      "pass": true,
+      "detail": "La intervención gi solo cambia configuración"
+    },
+    "gi_no_cambia_coupling": {
+      "pass": true,
+      "detail": "coupling basal"
+    },
+    "gi_exc_sin_cambio": {
+      "pass": true,
+      "detail": "La excitación directa se mantiene"
+    },
+    "gi_escala_contribucion_negativa": {
+      "pass": true,
+      "detail": "La contribución de pesos negativos se escala 1.5x"
+    },
+    "gi_senal_no_estrictamente_inhibitoria": {
+      "pass": true,
+      "detail": "ADVERTENCIA: el signo de x puede invertir el signo de x@Wn.T; no equivale automáticamente a inhibición fisiológica"
+    },
+    "coupling_W_original_intacta": {
+      "pass": true,
+      "detail": "Sin mutación"
+    },
+    "coupling_bloques_una_vez": {
+      "pass": true,
+      "detail": "Intermodulares a 0.5, intramodulares intactos"
+    },
+    "coupling_equivalencia_dinamica": {
+      "pass": true,
+      "detail": "max_err=0.0"
+    },
+    "pci_ambos_brazos_intervenidos": {
+      "pass": true,
+      "detail": "Control y perturbación usan coupling=.5"
+    },
+    "evaluate_pci_pasa_intervenciones": {
+      "pass": true,
+      "detail": "Verificación de código fuente, no prueba completa de ejecución"
+    },
+    "pci_gi_usa_cfg": {
+      "pass": true,
+      "detail": "PCI recibe ModelConfig; ejecución completa pendiente"
+    },
+    "pci_determinismo_local": {
+      "pass": true,
+      "detail": "pci1=0.4536564474745687, pci2=0.4536564474745687; prueba reducida, no validación científica"
+    },
+    "protocolo_capitulo_III_cotejado": {
+      "pass": false,
+      "detail": "No se suministró a esta ejecución el texto matemático original ni el protocolo H9 congelado"
+    }
+  },
+  "warnings": [
+    "La prueba de gi escala los pesos negativos, pero las activaciones x tienen signo: no implica inhibición fisiológica neta en cada paso.",
+    "El metadato protocol_matches_article del programa experiments.py depende de profile, ntrain, n_per_amp y d; no compara el protocolo matemático ni las condiciones H9.",
+    "El PCI implementado es un proxy basado en respuesta umbralizada y LZ76; no asumir equivalencia con PCI clínico.",
+    "La prueba de PCI usa un número reducido de repeticiones y no autoriza conclusiones confirmatorias.",
+    "No ejecutar una corrida confirmatoria hasta cotejar el capítulo III, condiciones, semillas, tamaños y plan inferencial."
+  ],
+  "protocol_verified": false,
+  "confirmatory_ready": false,
+  "technical_checks_passed": true
+}

@@ -1,0 +1,44 @@
+AUDITORÍA DE CONEXIÓN ENTRE DESCONEXIÓN Y PCI (10-12-2026)
+
+Fuentes inspeccionadas: cmodel(8).py, pci(1).py, experiments(5).py.
+Se conservan los originales; las modificaciones están en copias aisladas.
+
+Hallazgo A: experiments.evaluate pasaba coupling a run_trials para los estados
+pero no a perturbational_complexity. En consecuencia PCI utilizaba coupling=1.
+Hallazgo B: index_components recibía W sin escalar para el cálculo de c4,
+aunque los estados ya procedían de coupling<1.
+Hallazgo C: para ablate_*, PCI tampoco recibía ablate.
+
+Corrección: pci.perturbational_complexity acepta coupling y ablate y los pasa
+a AMBAS simulaciones, control y perturbada. experiments.evaluate entrega
+los mismos parámetros. Para c4 se utiliza una copia W_metric con el acoplamiento
+intermodular escalado exactamente una vez; run_trials sigue recibiendo W
+original y coupling para calcular los estados. No se cambió la fórmula de C,
+PCI ni LZ76.
+
+Verificaciones EJECUTADAS en entorno de prueba:
+- py_compile de todos los .py del paquete: PASS.
+- Matriz original no mutada: PASS.
+- Bloques intramodulares sin cambio y bloques intermodulares escalados: PASS.
+- Igualdad exacta de estados simulados con W original + coupling=.5 frente
+  a W previamente escalada + coupling=1, con la misma semilla: PASS.
+- Propagación de coupling=.3 y ablate=2 a AMBAS llamadas PCI: PASS (mock).
+- LZ76: constante 2, alternante 3, mixta 4: PASS.
+
+NO VERIFICADO:
+- Simulación confirmatoria completa H9 y sus valores estadísticos.
+- Concordancia exacta con el protocolo congelado H9 y modelización matemática
+  del capítulo III; requiere cotejo del documento y parámetros vigentes.
+- Validación neurofisiológica de PCI; la métrica es un proxy computacional.
+- Revisión de la variante matemática LZ76 mediante pruebas de referencia externas.
+- Efecto de otros cambios de software del equipo del usuario posteriores
+  a los archivos aquí inspeccionados.
+
+ATENCIÓN: el documento antiguo de modelización reporta H9 parcialmente
+sostenida (desconexión favorable; potenciación inhibitoria no). Sus valores
+históricos NO deben reciclarse como resultados de una nueva corrida confirmatoria.
+
+USO DE FIGURAS: H9_preparar_datos_figuras.py --input <ruta>/experiment_results.csv
+--output H9_seed_results.csv; luego H9_figuras_validacion.py --input
+H9_seed_results.csv --outdir H9_Figuras. Requiere resultados reales y PCI finito.
+Las figuras no constituyen evidencia de significación por sí mismas.

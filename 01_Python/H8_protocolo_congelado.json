@@ -1,0 +1,139 @@
+{
+  "hypothesis": "H8",
+  "stage": "PRESPECIFIED_NOT_YET_CONFIRMATORY",
+  "primary_architecture": "six-module recurrent cmodel.py; deepgw excluded from primary inference",
+  "dimensions": [
+    8,
+    12,
+    16
+  ],
+  "ntrain": 300,
+  "n_per_amplitude": 60,
+  "seeds": {
+    "H1": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "H4": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "H5": [
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339
+    ]
+  },
+  "conditions": {
+    "H1": [
+      "baseline",
+      "ablate_3"
+    ],
+    "H4": [
+      "ge_0.5",
+      "ge_0.75",
+      "ge_1.0",
+      "ge_1.25",
+      "ge_1.5",
+      "ge_3.0",
+      "ge_3.5",
+      "ge_4.0"
+    ],
+    "H5": [
+      "baseline",
+      "prune_0.3",
+      "prune_0.5",
+      "prune_0.7",
+      "prune_0.8",
+      "prune_0.9",
+      "prune_0.95"
+    ]
+  },
+  "metrics": [
+    "C",
+    "c2",
+    "accuracy",
+    "c1",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "H4_regions": {
+    "low": [
+      0.5,
+      0.75
+    ],
+    "center": [
+      1.0,
+      1.25,
+      1.5
+    ],
+    "high": [
+      3.0,
+      3.5,
+      4.0
+    ]
+  },
+  "H5_definition": "first pruning threshold where relative C loss >= 10% vs first pruning threshold where relative accuracy loss >= 10%; exploratory sensitivity to threshold required; no automatic confirmation from threshold alone",
+  "H1_definition": "paired baseline minus ablate_3 for C, c2 and accuracy, per dimension",
+  "H4_definition": "paired seed-level central mean minus low mean and central mean minus high mean for both C and accuracy; all four directional contrasts",
+  "statistical_plan": "per dimension paired Wilcoxon two-sided with Holm within H1 3 and H4 4 contrasts; H5 precedence evaluated at seed level, binomial exact test against 0.5; interpret multiple dimensions descriptively and apply Holm across dimensions within hypothesis",
+  "source_sha256": {
+    "cmodel.py": "b6c4a854c039956621bb083cf2edbeaab29a6ad1fe5ab61fcee41dd1a8016da9",
+    "experiments.py": "ca155e76dd45f222011d7d4f957bec2b575f9e53c760d4e81eeb123403b25461"
+  },
+  "note": "Dimension choices and thresholds are proposed here before H8 result generation, not claimed to originate in prior article. Pilot outputs must be segregated and never used for confirmatory inference."
+}

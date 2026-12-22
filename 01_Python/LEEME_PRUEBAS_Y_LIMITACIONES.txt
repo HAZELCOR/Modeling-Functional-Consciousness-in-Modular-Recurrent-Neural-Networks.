@@ -1,0 +1,43 @@
+H9 — paquete de solución de las 14 discrepancias, 2026-12-10.
+
+ARCHIVOS:
+H9_ejecutar_reproduccion_v3.py: ejecutor v2 endurecido; colocar en Proyecto_IEEE/01_Python.
+H9_verificar_corrida.py: verificación independiente de solo lectura de salidas v3.
+H9_integridad_hipotesis_previas.py: inventario de integridad fuera de H9; guardar manifiesto fuera del proyecto.
+H9_analisis_inferencial.R: 18 contrastes Wilcoxon exactos por programación dinámica, Holm y regla conjunta.
+PROTOCOLO_H9_ESTRUCTURADO_BORRADOR.json: borrador NO autorizado.
+
+COMPROBACIONES REALIZADAS EN SANDBOX:
+- Sintaxis Python compilada correctamente.
+- Plan estructurado validado por la función v3.
+- Informe instrumental real auditoria_instrumental_h9_01.json aceptado por validador v3.
+- Prueba técnica aislada de 3 condiciones, semilla 100: COMPLETA; verificador PASS.
+- Prueba técnica aislada de 10 condiciones, semilla 100: COMPLETA; verificador PASS.
+- Valores de las 10 condiciones reproducen los valores preliminares recibidos.
+- No se modificaron los archivos cmodel.py, pci.py ni experiments.py.
+
+PENDIENTE:
+- Rscript no está instalado en este entorno; el código R NO ha sido ejecutado aquí.
+- No se ha ensayado una interrupción real y reanudación con v3.
+- No se ha ejecutado el modo full, ni se ha congelado el protocolo.
+- No se ha comparado el inventario de H1-H8 en el Mac del usuario.
+- No se han generado figuras finales; se requieren resultados full y análisis R validados.
+
+PROTECCIÓN:
+Nunca sobrescribir corridas previas. Crear un nuevo --run-id.
+No cambiar status DRAFT_NOT_AUTHORIZED ni statistical_plan_frozen false sin aprobación y pruebas.
+
+EJEMPLO DE INVENTARIO PREVIO, desde 01_Python (guardar FUERA de Proyecto_IEEE):
+python3 H9_integridad_hipotesis_previas.py .. --save "$HOME/Downloads/inventario_previo_H1_H8.json"
+
+EJEMPLO DE PRUEBA TÉCNICA, desde 01_Python:
+python3 H9_ejecutar_reproduccion_v3.py --mode preflight --run-id prueba_v3_nueva
+
+VERIFICACIÓN DE LA PRUEBA:
+python3 H9_verificar_corrida.py ../02_Data/H9/Resultados_Python/H9_Preflight_prueba_v3_nueva
+
+NO ejecutar full todavía: requiere aprobación formal del plan, ensayo de R, recuperación y auditoría local.
+
+FIGURAS (código incluido, NO ejecutado; requiere FULL y R):
+python3 H9_figuras_despues_de_cierre.py CARPETA_FULL CARPETA_RESULTADOS_R CARPETA_NUEVA_FIGURAS
+Crea tres SVG únicamente después de comprobar que la corrida es FULL y que R tiene los 18 contrastes.
